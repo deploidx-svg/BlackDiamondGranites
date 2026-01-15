@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import productsStock from '@assets/stock_images/recycled_constructio_af69655d.jpg';
 
 export default function OutputProducts() {
   const products = [
@@ -11,11 +12,16 @@ export default function OutputProducts() {
   return (
     <section className="py-24 bg-background">
       <div className="container mx-auto px-6">
-        <div className="text-center max-w-3xl mx-auto mb-20">
-          <h2 className="text-4xl font-heading font-bold text-white mb-6">Recycled Construction Materials</h2>
-          <p className="text-lg text-muted-foreground">
-            Granite waste is transformed into high-quality, application-ready construction products suitable for infrastructure and building projects.
-          </p>
+        <div className="flex flex-col lg:flex-row gap-12 items-center mb-20">
+          <div className="lg:w-1/2">
+            <h2 className="text-4xl font-heading font-bold text-white mb-6">Recycled Construction Materials</h2>
+            <p className="text-lg text-muted-foreground">
+              Granite waste is transformed into high-quality, application-ready construction products suitable for infrastructure and building projects.
+            </p>
+          </div>
+          <div className="lg:w-1/2 rounded-2xl overflow-hidden border border-white/10 shadow-2xl h-64 w-full">
+            <img src={productsStock} alt="Recycled Materials" className="w-full h-full object-cover" />
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">

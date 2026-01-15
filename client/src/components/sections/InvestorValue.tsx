@@ -1,4 +1,5 @@
 import { TrendingUp, CheckCircle, Scaling, Globe } from "lucide-react";
+import investorStock from '@assets/stock_images/investors_in_busines_92f458a9.jpg';
 
 export default function InvestorValue() {
   const values = [
@@ -21,6 +22,9 @@ export default function InvestorValue() {
               <p className="text-lg text-muted-foreground">
                 This facility represents a future-ready industrial model aligned with circular economy principles, regulatory frameworks, and sustainable infrastructure growth.
               </p>
+              <div className="rounded-2xl overflow-hidden border border-white/10 shadow-inner my-8">
+                <img src={investorStock} alt="Investor Site Visit" className="w-full h-64 object-cover" />
+              </div>
               <p className="text-lg text-muted-foreground">
                 We bridge the gap between industrial waste management and the growing demand for sustainable construction materials.
               </p>

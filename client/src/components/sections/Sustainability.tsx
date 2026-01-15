@@ -1,4 +1,5 @@
 import { ShieldCheck, Droplets, Wind, Leaf, Recycle } from "lucide-react";
+import sustainableStock from '@assets/stock_images/modern_sustainable_i_1715b137.jpg';
 
 export default function Sustainability() {
   const features = [
@@ -41,6 +42,9 @@ export default function Sustainability() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               The plant is engineered to meet and exceed environmental norms through advanced pollution control systems, efficient water management, and zero-waste processing.
             </p>
+            <div className="rounded-xl overflow-hidden mb-8 border border-white/10 shadow-2xl">
+              <img src={sustainableStock} alt="Sustainable Industrial Facility" className="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-700" />
+            </div>
             <div className="inline-block px-4 py-2 border border-accent/20 rounded-full bg-accent/5 text-accent text-sm font-medium">
               ISO 14001 Compliant Standards
             </div>

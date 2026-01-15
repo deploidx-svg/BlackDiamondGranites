@@ -12,6 +12,7 @@ import {
   PackageCheck 
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import machineStock from '@assets/stock_images/industrial_stone_cru_30a75893.jpg';
 
 const steps = [
   { id: 1, title: "Granite Waste Intake", icon: Truck, desc: "Raw material collection and initial quality check" },
@@ -30,61 +31,39 @@ export default function ProcessFlow() {
   return (
     <section className="py-24 bg-background relative overflow-hidden">
       <div className="container mx-auto px-6">
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mb-20 max-w-3xl"
-        >
-          <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-6">
-            Closed-Loop Recycling Process
-          </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            Our plant operates on a fully integrated, zero-waste recycling model where granite waste is systematically processed, reused, and converted into certified construction materials with no liquid discharge.
-          </p>
-        </motion.div>
+        <div className="flex flex-col lg:flex-row gap-12 items-end mb-20">
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="lg:w-2/3"
+          >
+            <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-6">
+              Closed-Loop Recycling Process
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Our plant operates on a fully integrated, zero-waste recycling model where granite waste is systematically processed, reused, and converted into certified construction materials with no liquid discharge.
+            </p>
+          </motion.div>
+          <div className="lg:w-1/3 rounded-xl overflow-hidden border border-white/10 h-32 w-full hidden lg:block">
+            <img src={machineStock} alt="Industrial Jaw Crusher" className="w-full h-full object-cover grayscale" />
+          </div>
+        </div>
 
         {/* Desktop Process Flow - Snake Layout */}
         <div className="hidden lg:grid grid-cols-4 gap-y-16 gap-x-8 relative">
-          {/* Connecting Lines Layer (SVG Overlay could go here, but using CSS borders for simplicity and robustness) */}
-          
           {steps.map((step, index) => {
-            // Determine row and direction
             const row = Math.floor(index / 4);
             const isEvenRow = row % 2 === 0;
             const colIndex = index % 4;
-            
-            // Logic for snake layout ordering
-            // Row 0: 0, 1, 2, 3 (Left to Right)
-            // Row 1: 7, 6, 5, 4 (Right to Left)
-            // Row 2: 8, 9, 10, (11) (Left to Right)
-            
-            // We need to render them in the visual order (0-3, then 4-7 reversed visually, etc)
-            // But the array is linear. 
-            // Better approach: Render straight grid, visually manipulate order? No, DOM order matters for screen readers.
-            // Let's stick to a visual grid where we place items carefully or use a path line.
-            
-            // Actually, a simpler way for the "Snake" effect with pure Grid is tricky with just one map.
-            // Let's manually position the items in the grid based on the visual flow needed.
-            
-            // Grid Position Calculation
             let gridCol = isEvenRow ? colIndex + 1 : 4 - colIndex;
             let gridRow = row + 1;
             
-            // For the last row (Row 2, items 8, 9, 10)
-            // It needs to go Left to Right.
-            // Item 8 (index 8) -> Row 2, Col 1
-            // Item 9 (index 9) -> Row 2, Col 2
-            // Item 10 (index 10) -> Row 2, Col 3
-            
-            // Connecting Arrow Logic
             let arrowType = null;
             if (index < steps.length - 1) {
               if (colIndex < 3) {
-                 // Standard horizontal flow
                  arrowType = isEvenRow ? 'right' : 'left';
               } else {
-                 // End of row, go down
                  arrowType = 'down';
               }
             }
@@ -109,7 +88,6 @@ export default function ProcessFlow() {
                   <h3 className="text-lg font-bold text-white mb-1 group-hover:text-accent transition-colors">{step.title}</h3>
                   {step.subtitle && <span className="text-sm text-secondary block mb-2">{step.subtitle}</span>}
                   
-                  {/* Hover Reveal Description */}
                   <div className="h-0 overflow-hidden group-hover:h-auto transition-all duration-300 ease-in-out opacity-0 group-hover:opacity-100">
                     <p className="text-xs text-muted-foreground mt-2 max-w-[200px] border-t border-white/10 pt-2">
                       {step.desc}
@@ -135,7 +113,6 @@ export default function ProcessFlow() {
                         arrowType === 'down' && "w-[2px] h-full min-h-[40px]"
                       )}
                     />
-                    {/* Arrow head */}
                     <motion.div 
                          initial={{ opacity: 0.2 }}
                          animate={{ opacity: [0.2, 1, 0.2] }}

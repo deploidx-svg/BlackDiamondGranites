@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import heroStock from '@assets/stock_images/modern_granite_recyc_20dfba5e.jpg';
 
 export default function Hero() {
   return (
@@ -9,7 +10,7 @@ export default function Hero() {
         <div 
           className="w-full h-full bg-cover bg-center opacity-40 scale-105 animate-subtle-zoom"
           style={{ 
-            backgroundImage: `url('/attached_assets/generated_images/dark_industrial_texture_background.png')` 
+            backgroundImage: `url(${heroStock})` 
           }} 
         />
         <div className="absolute inset-0 bg-linear-to-b from-transparent via-background/20 to-background z-20" />
