@@ -1,0 +1,65 @@
+import { ShieldCheck, Droplets, Wind, Leaf, Recycle } from "lucide-react";
+
+export default function Sustainability() {
+  const features = [
+    {
+      icon: Droplets,
+      title: "Zero Liquid Discharge",
+      desc: "90% water reuse efficiency with advanced recycling systems."
+    },
+    {
+      icon: ShieldCheck,
+      title: "Fully Enclosed Units",
+      desc: "Crushing and screening happens in sealed environments to contain noise and dust."
+    },
+    {
+      icon: Wind,
+      title: "Dust Suppression",
+      desc: "Mist cannons and high-efficiency bag filters ensure clean air standards."
+    },
+    {
+      icon: Recycle,
+      title: "Value from Waste",
+      desc: "Slurry is converted into value-added products, leaving zero waste."
+    },
+    {
+      icon: Leaf,
+      title: "Green Belt Zones",
+      desc: "Dedicated buffer zones with vegetation to maintain ecological balance."
+    }
+  ];
+
+  return (
+    <section className="py-24 bg-card/30 border-y border-white/5 relative">
+      <div className="container mx-auto px-6">
+        <div className="flex flex-col lg:flex-row gap-16 items-start">
+          <div className="lg:w-1/3 sticky top-24">
+            <h2 className="text-4xl font-heading font-bold text-white mb-6">
+              Built for <br/>
+              <span className="text-accent">Environmental Compliance</span>
+            </h2>
+            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
+              The plant is engineered to meet and exceed environmental norms through advanced pollution control systems, efficient water management, and zero-waste processing.
+            </p>
+            <div className="inline-block px-4 py-2 border border-accent/20 rounded-full bg-accent/5 text-accent text-sm font-medium">
+              ISO 14001 Compliant Standards
+            </div>
+          </div>
+
+          <div className="lg:w-2/3 grid md:grid-cols-2 gap-6">
+            {features.map((feature, i) => (
+              <div 
+                key={i} 
+                className="p-8 bg-background border border-white/5 hover:border-accent/30 transition-colors duration-300 rounded-lg group"
+              >
+                <feature.icon className="w-10 h-10 text-secondary mb-6 group-hover:text-accent transition-colors" />
+                <h3 className="text-xl font-bold text-white mb-3">{feature.title}</h3>
+                <p className="text-muted-foreground">{feature.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

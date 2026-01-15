@@ -1,0 +1,71 @@
+import { motion } from "framer-motion";
+
+export default function Hero() {
+  return (
+    <section className="relative h-screen w-full flex items-center justify-center overflow-hidden bg-background">
+      {/* Background with overlay */}
+      <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0 bg-black/60 z-10" />
+        <div 
+          className="w-full h-full bg-cover bg-center opacity-40 scale-105 animate-subtle-zoom"
+          style={{ 
+            backgroundImage: `url('/attached_assets/generated_images/dark_industrial_texture_background.png')` 
+          }} 
+        />
+        <div className="absolute inset-0 bg-linear-to-b from-transparent via-background/20 to-background z-20" />
+      </div>
+
+      <div className="relative z-30 container mx-auto px-6 text-center max-w-5xl">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, ease: "easeOut" }}
+        >
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-heading font-bold tracking-tighter text-white mb-6">
+            Zero-Waste <span className="text-secondary">Granite Recycling</span>
+          </h1>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="max-w-3xl mx-auto"
+        >
+          <p className="text-xl md:text-2xl text-white/80 font-light leading-relaxed mb-12">
+            Transforming granite waste into high-quality construction materials through a closed-loop, environmentally responsible recycling process.
+          </p>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 1, delay: 0.8 }}
+          className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12 text-sm uppercase tracking-widest text-secondary/80 font-medium"
+        >
+          <span className="flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Sustainable
+          </span>
+          <span className="flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Compliant
+          </span>
+          <span className="flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Scalable
+          </span>
+          <span className="flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Future-Ready
+          </span>
+        </motion.div>
+      </div>
+
+      <motion.div 
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 z-30"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 1.5, duration: 1 }}
+      >
+        <div className="w-[1px] h-24 bg-gradient-to-b from-secondary to-transparent" />
+      </motion.div>
+    </section>
+  );
+}
