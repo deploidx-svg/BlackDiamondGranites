@@ -28,7 +28,7 @@ export default function Hero() {
              </div>
           </div>
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-heading font-bold tracking-tighter text-white mb-8 leading-[0.9]">
-            Diamond <br/> <span className="text-secondary italic">Standard</span> Recycling
+            BlackDiamond<br/> <span className="text-secondary italic font-light">Granites</span>
           </h1>
         </motion.div>
 
