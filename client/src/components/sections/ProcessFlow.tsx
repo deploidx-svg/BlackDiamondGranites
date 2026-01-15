@@ -337,11 +337,21 @@ export default function ProcessFlow() {
         </div>
 
         {/* Supporting Explanatory Text */}
-        <div className="mt-20 max-w-4xl mx-auto border-t border-white/5 pt-12">
-          <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+        <div className="mt-20 max-w-4xl mx-auto border-t border-white/5 pt-12 space-y-8">
+          <p className="text-xl text-muted-foreground leading-relaxed">
             The recycling process integrates crushing, screening, washing, and water recovery into a single closed-loop system. Granite waste, slurry, and rejected blocks are processed through multiple stages to produce construction-grade materials while ensuring zero liquid discharge and complete reuse of waste streams.
           </p>
-          <div className="flex items-center gap-3 text-sm text-secondary font-mono bg-white/5 p-4 rounded-lg inline-block">
+          <div className="grid md:grid-cols-2 gap-8 text-sm leading-relaxed text-muted-foreground">
+            <div className="bg-white/[0.02] p-6 rounded-xl border border-white/5">
+              <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Closed-Loop Engineering</h4>
+              <p>By recirculating process water and recovering mineral fines, the system eliminates traditional industrial waste runoff. Every cubic meter of water is accounted for, significantly reducing the environmental footprint and operational costs of the facility.</p>
+            </div>
+            <div className="bg-white/[0.02] p-6 rounded-xl border border-white/5">
+              <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Material Recovery</h4>
+              <p>Advanced hydraulic classification separates particles with precision, ensuring that the final M-Sand and P-Sand products meet stringent infrastructure specifications for strength, shape, and silt content, rivaling virgin river sand.</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3 text-sm text-secondary font-mono bg-white/5 p-4 rounded-lg">
             <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
             <span className="uppercase tracking-widest font-bold text-[10px]">Technical Note:</span>
             <span>Clarified water from the washing process is treated through settling tanks and filter press systems and reused continuously within the plant.</span>

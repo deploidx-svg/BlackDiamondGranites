@@ -49,9 +49,18 @@ export default function InvestorValue() {
 
             {/* Content Enrichment */}
             <div className="mt-8 space-y-6">
-              <p className="text-sm text-muted-foreground leading-relaxed border-t border-white/5 pt-6">
-                The project leverages an existing 250 TPH crusher unit, reducing initial capital expenditure while enabling large-scale recycling operations. The availability of 6 acres of land supports efficient plant layout, stockyard management, water treatment facilities, and future capacity expansion.
-              </p>
+              <div className="bg-white/[0.02] p-6 rounded-xl border border-white/5">
+                <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Operational Efficiency</h4>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  The project leverages an existing 250 TPH crusher unit, reducing initial capital expenditure while enabling large-scale recycling operations. The availability of 6 acres of land supports efficient plant layout, stockyard management, water treatment facilities, and future capacity expansion.
+                </p>
+              </div>
+              <div className="bg-white/[0.02] p-6 rounded-xl border border-white/5">
+                <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Market Strategic Positioning</h4>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  With rapid urbanization and strict sand mining regulations, our certified recycled products are positioned to meet the high demand from Tier-1 developers and government infrastructure projects, ensuring a stable and growing revenue stream.
+                </p>
+              </div>
               <p className="text-base font-bold text-white tracking-wide border-l-2 border-accent pl-4 italic">
                 The model is designed for long-term operational stability, regulatory readiness, and sustainable revenue generation.
               </p>

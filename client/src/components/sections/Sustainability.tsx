@@ -63,11 +63,22 @@ export default function Sustainability() {
             ))}
 
             {/* Content Enrichment */}
-            <div className="md:col-span-2 mt-8 p-8 bg-white/[0.02] border border-white/5 rounded-lg space-y-4">
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                The facility is engineered to comply with environmental regulations prescribed by KSPCB, MoEFCC, and Construction & Demolition Waste Management Rules, 2016. Pollution control systems, water recycling infrastructure, and green belt development form the core of operational compliance.
-              </p>
-              <p className="text-sm font-bold text-accent uppercase tracking-[0.2em] pt-2 border-t border-white/5">
+            <div className="md:col-span-2 mt-8 p-8 bg-white/[0.02] border border-white/5 rounded-lg space-y-6">
+              <div className="grid md:grid-cols-2 gap-8">
+                <div>
+                  <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Regulatory Compliance</h4>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    The facility is engineered to comply with environmental regulations prescribed by KSPCB, MoEFCC, and Construction & Demolition Waste Management Rules, 2016. Pollution control systems, water recycling infrastructure, and green belt development form the core of operational compliance.
+                  </p>
+                </div>
+                <div>
+                  <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Zero Discharge Policy</h4>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    Our rigorous internal audits and automated monitoring systems ensure that no liquid or solid waste leaves the plant boundary. This commitment to Zero Liquid Discharge (ZLD) protects local water tables and aligns with global ESG investment criteria.
+                  </p>
+                </div>
+              </div>
+              <p className="text-sm font-bold text-accent uppercase tracking-[0.2em] pt-4 border-t border-white/5">
                 Target: 100% waste utilization and zero discharge outside the premises.
               </p>
             </div>
