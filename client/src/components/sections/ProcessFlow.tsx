@@ -337,24 +337,67 @@ export default function ProcessFlow() {
         </div>
 
         {/* Supporting Explanatory Text */}
-        <div className="mt-20 max-w-4xl mx-auto border-t border-white/5 pt-12 space-y-8">
-          <p className="text-xl text-muted-foreground leading-relaxed">
-            The recycling process integrates crushing, screening, washing, and water recovery into a single closed-loop system. Granite waste, slurry, and rejected blocks are processed through multiple stages to produce construction-grade materials while ensuring zero liquid discharge and complete reuse of waste streams.
-          </p>
-          <div className="grid md:grid-cols-2 gap-8 text-sm leading-relaxed text-muted-foreground">
-            <div className="bg-white/[0.02] p-6 rounded-xl border border-white/5">
-              <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Closed-Loop Engineering</h4>
-              <p>By recirculating process water and recovering mineral fines, the system eliminates traditional industrial waste runoff. Every cubic meter of water is accounted for, significantly reducing the environmental footprint and operational costs of the facility.</p>
+        <div className="mt-20 max-w-4xl mx-auto border-t border-white/5 pt-12 space-y-12">
+          <div className="space-y-6">
+            <h3 className="text-2xl font-heading font-bold text-white uppercase tracking-tight">Technical Architecture & Workflow</h3>
+            <p className="text-xl text-muted-foreground leading-relaxed">
+              The recycling process integrates crushing, screening, washing, and water recovery into a single closed-loop system. Granite waste, slurry, and rejected blocks are processed through multiple stages to produce construction-grade materials while ensuring zero liquid discharge and complete reuse of waste streams.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
+              <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
+                <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+                Phase I: Material Reduction
+              </h4>
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                Initial processing begins with the intake of raw granite waste. Rejected blocks and debris are fed into a high-capacity jaw crusher. This stage is critical for achieving primary size reduction, breaking down massive waste into manageable fragments suitable for secondary processing. The system is calibrated to handle various hardness levels typical of premium granite.
+              </p>
             </div>
-            <div className="bg-white/[0.02] p-6 rounded-xl border border-white/5">
-              <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Material Recovery</h4>
-              <p>Advanced hydraulic classification separates particles with precision, ensuring that the final M-Sand and P-Sand products meet stringent infrastructure specifications for strength, shape, and silt content, rivaling virgin river sand.</p>
+            <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
+              <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
+                <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+                Phase II: Classification & Washing
+              </h4>
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                Secondary crushing and vibrating screens further refine the material. The sand washing unit uses hydraulic classification to remove ultra-fine impurities and organic matter. This ensures that the resulting Manufactured Sand (M-Sand) and Plastering Sand (P-Sand) possess the ideal grain shape and purity required for high-strength concrete applications.
+              </p>
             </div>
           </div>
-          <div className="flex items-center gap-3 text-sm text-secondary font-mono bg-white/5 p-4 rounded-lg">
-            <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-            <span className="uppercase tracking-widest font-bold text-[10px]">Technical Note:</span>
-            <span>Clarified water from the washing process is treated through settling tanks and filter press systems and reused continuously within the plant.</span>
+
+          <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-6">
+            <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
+              <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+              Closed-Loop Water Management
+            </h4>
+            <div className="grid md:grid-cols-3 gap-8">
+              <div className="space-y-2">
+                <span className="text-accent font-bold text-lg">90%</span>
+                <p className="text-xs text-muted-foreground">Water recovery rate through automated filtration.</p>
+              </div>
+              <div className="space-y-2">
+                <span className="text-accent font-bold text-lg">ZLD</span>
+                <p className="text-xs text-muted-foreground">Zero Liquid Discharge protocol for environmental safety.</p>
+              </div>
+              <div className="space-y-2">
+                <span className="text-accent font-bold text-lg">Continuous</span>
+                <p className="text-xs text-muted-foreground">Recirculation loop minimizing external intake.</p>
+              </div>
+            </div>
+            <p className="text-sm leading-relaxed text-muted-foreground border-t border-white/5 pt-6">
+              By recirculating process water and recovering mineral fines, the system eliminates traditional industrial waste runoff. Every cubic meter of water is accounted for, significantly reducing the environmental footprint and operational costs of the facility. Advanced hydraulic classification separates particles with precision, ensuring the final product rivals virgin river sand.
+            </p>
+          </div>
+
+          <div className="flex items-center gap-4 text-sm text-secondary font-mono bg-white/5 p-6 rounded-xl border border-secondary/10">
+            <div className="p-2 bg-accent/20 rounded-lg">
+              <RefreshCw className="w-4 h-4 text-accent animate-spin-slow" />
+            </div>
+            <div>
+              <span className="uppercase tracking-widest font-bold text-[10px] block mb-1">Critical Technical Note:</span>
+              <p className="text-xs opacity-80 leading-relaxed">Clarified water from the washing process is treated through high-pressure settling tanks and filter press systems, then pressurized for immediate reuse within the primary washing cycle.</p>
+            </div>
           </div>
         </div>
 

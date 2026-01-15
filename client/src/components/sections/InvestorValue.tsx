@@ -48,21 +48,40 @@ export default function InvestorValue() {
             </div>
 
             {/* Content Enrichment */}
-            <div className="mt-8 space-y-6">
-              <div className="bg-white/[0.02] p-6 rounded-xl border border-white/5">
-                <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Operational Efficiency</h4>
-                <p className="text-sm text-muted-foreground leading-relaxed">
-                  The project leverages an existing 250 TPH crusher unit, reducing initial capital expenditure while enabling large-scale recycling operations. The availability of 6 acres of land supports efficient plant layout, stockyard management, water treatment facilities, and future capacity expansion.
-                </p>
+            <div className="mt-12 space-y-8">
+              <h4 className="text-2xl font-heading font-bold text-white uppercase tracking-tight">Strategic Investment Rationale</h4>
+              
+              <div className="grid gap-6">
+                <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
+                  <h5 className="text-secondary font-bold uppercase tracking-wider text-xs">Resource Efficiency & Scale</h5>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    The project leverages an existing 250 TPH crusher unit, significantly reducing initial capital expenditure while enabling large-scale recycling operations immediately. The facility sits on a strategic 6-acre land parcel, providing ample space for optimized stockyard management, high-volume water treatment systems, and future modular capacity expansion.
+                  </p>
+                </div>
+                
+                <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
+                  <h5 className="text-secondary font-bold uppercase tracking-wider text-xs">Regulatory Advantage & Market Gap</h5>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    With rapid urbanization in the region and increasing state-level restrictions on natural river sand mining, BlackDiamondGranites occupies a critical market gap. Our certified recycled materials provide a sustainable, compliant, and cost-effective alternative for Tier-1 infrastructure developers, ensuring consistent off-take and revenue stability.
+                  </p>
+                </div>
+
+                <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5">
+                  <div className="grid md:grid-cols-2 gap-8">
+                    <div className="space-y-2">
+                      <h6 className="text-white font-bold text-[10px] uppercase">CAPEX Advantage</h6>
+                      <p className="text-[11px] text-muted-foreground">Leveraging existing infrastructure to minimize entry costs and maximize ROI.</p>
+                    </div>
+                    <div className="space-y-2">
+                      <h6 className="text-white font-bold text-[10px] uppercase">Operational Stability</h6>
+                      <p className="text-[11px] text-muted-foreground">Scalable process logic with redundant safety and environmental systems.</p>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div className="bg-white/[0.02] p-6 rounded-xl border border-white/5">
-                <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">Market Strategic Positioning</h4>
-                <p className="text-sm text-muted-foreground leading-relaxed">
-                  With rapid urbanization and strict sand mining regulations, our certified recycled products are positioned to meet the high demand from Tier-1 developers and government infrastructure projects, ensuring a stable and growing revenue stream.
-                </p>
-              </div>
-              <p className="text-base font-bold text-white tracking-wide border-l-2 border-accent pl-4 italic">
-                The model is designed for long-term operational stability, regulatory readiness, and sustainable revenue generation.
+
+              <p className="text-lg font-bold text-white tracking-wide border-l-4 border-accent pl-6 py-2 italic bg-accent/5">
+                Designed for long-term operational stability, regulatory readiness, and sustainable revenue generation in the circular economy.
               </p>
             </div>
           </div>
