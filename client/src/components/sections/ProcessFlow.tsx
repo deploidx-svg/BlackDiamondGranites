@@ -192,7 +192,8 @@ const steps = [
 
 export default function ProcessFlow() {
   return (
-    <section className="py-24 bg-background relative overflow-hidden">
+    <section className="py-24 bg-background relative overflow-hidden bg-grid-white">
+      <div className="absolute inset-0 bg-linear-to-b from-background via-transparent to-background pointer-events-none" />
       <div className="container mx-auto px-6">
         <div className="flex flex-col lg:flex-row gap-12 items-end mb-20">
           <motion.div 

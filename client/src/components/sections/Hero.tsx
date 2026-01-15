@@ -22,8 +22,13 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: "easeOut" }}
         >
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-heading font-bold tracking-tighter text-white mb-6">
-            Zero-Waste <span className="text-secondary">Granite Recycling</span>
+          <div className="mb-4 flex justify-center">
+             <div className="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] uppercase tracking-[0.3em] text-secondary font-bold backdrop-blur-sm">
+                Black Diamond Granites • Circular Economy
+             </div>
+          </div>
+          <h1 className="text-6xl md:text-8xl lg:text-9xl font-heading font-bold tracking-tighter text-white mb-8 leading-[0.9]">
+            Diamond <br/> <span className="text-secondary italic">Standard</span> Recycling
           </h1>
         </motion.div>
 

@@ -5,9 +5,9 @@ export default function Footer() {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12">
           <div>
-            <h2 className="text-2xl font-heading font-bold text-white mb-2">GraniteCycle</h2>
+            <h2 className="text-2xl font-heading font-bold text-white mb-2 italic">BlackDiamond<span className="font-light not-italic text-secondary">Granites</span></h2>
             <p className="text-sm text-muted-foreground max-w-md">
-              A premium industrial initiative transforming waste into resource.
+              A premium industrial initiative transforming waste into resource through precision engineering.
             </p>
           </div>
           

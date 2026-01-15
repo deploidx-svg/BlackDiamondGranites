@@ -22,8 +22,8 @@ export default function Header() {
     >
       <div className="container mx-auto flex justify-between items-center">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 bg-secondary rounded flex items-center justify-center font-heading font-bold text-background text-xl">G</div>
-          <span className="font-heading font-bold text-xl tracking-tight text-white uppercase">GraniteCycle</span>
+          <div className="w-8 h-8 bg-linear-to-br from-white to-secondary rounded-sm rotate-45 flex items-center justify-center font-heading font-bold text-background text-lg -rotate-45">BD</div>
+          <span className="font-heading font-bold text-xl tracking-tighter text-white uppercase italic">BlackDiamond<span className="text-secondary not-italic font-light">Granites</span></span>
         </div>
         
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium uppercase tracking-widest">
