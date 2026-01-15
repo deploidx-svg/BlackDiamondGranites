@@ -336,6 +336,18 @@ export default function ProcessFlow() {
           })}
         </div>
 
+        {/* Supporting Explanatory Text */}
+        <div className="mt-20 max-w-4xl mx-auto border-t border-white/5 pt-12">
+          <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+            The recycling process integrates crushing, screening, washing, and water recovery into a single closed-loop system. Granite waste, slurry, and rejected blocks are processed through multiple stages to produce construction-grade materials while ensuring zero liquid discharge and complete reuse of waste streams.
+          </p>
+          <div className="flex items-center gap-3 text-sm text-secondary font-mono bg-white/5 p-4 rounded-lg inline-block">
+            <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
+            <span className="uppercase tracking-widest font-bold text-[10px]">Technical Note:</span>
+            <span>Clarified water from the washing process is treated through settling tanks and filter press systems and reused continuously within the plant.</span>
+          </div>
+        </div>
+
         {/* Mobile View - Simplified Timeline */}
         <div className="lg:hidden relative border-l border-white/10 ml-6 space-y-16 py-8">
           {steps.map((step, index) => (

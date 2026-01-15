@@ -30,6 +30,9 @@ export default function Hero() {
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-heading font-bold tracking-tighter text-white mb-8 leading-[0.9]">
             Zero-Waste <br/> <span className="text-secondary italic font-light">Granite Recycling</span>
           </h1>
+          <p className="text-sm md:text-base text-secondary/60 font-medium tracking-wide max-w-2xl mx-auto mb-8 border-t border-white/5 pt-4">
+            A 250 TPH granite recycling facility operating on a 6-acre site, designed to align with circular economy and environmental compliance frameworks.
+          </p>
         </motion.div>
 
         <motion.div

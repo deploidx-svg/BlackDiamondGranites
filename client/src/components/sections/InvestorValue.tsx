@@ -46,6 +46,16 @@ export default function InvestorValue() {
                 <p className="text-accent font-medium">Environmentally responsible revenue generation</p>
               </div>
             </div>
+
+            {/* Content Enrichment */}
+            <div className="mt-8 space-y-6">
+              <p className="text-sm text-muted-foreground leading-relaxed border-t border-white/5 pt-6">
+                The project leverages an existing 250 TPH crusher unit, reducing initial capital expenditure while enabling large-scale recycling operations. The availability of 6 acres of land supports efficient plant layout, stockyard management, water treatment facilities, and future capacity expansion.
+              </p>
+              <p className="text-base font-bold text-white tracking-wide border-l-2 border-accent pl-4 italic">
+                The model is designed for long-term operational stability, regulatory readiness, and sustainable revenue generation.
+              </p>
+            </div>
           </div>
         </div>
       </div>

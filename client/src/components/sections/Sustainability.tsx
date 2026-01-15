@@ -61,6 +61,16 @@ export default function Sustainability() {
                 <p className="text-muted-foreground">{feature.desc}</p>
               </div>
             ))}
+
+            {/* Content Enrichment */}
+            <div className="md:col-span-2 mt-8 p-8 bg-white/[0.02] border border-white/5 rounded-lg space-y-4">
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                The facility is engineered to comply with environmental regulations prescribed by KSPCB, MoEFCC, and Construction & Demolition Waste Management Rules, 2016. Pollution control systems, water recycling infrastructure, and green belt development form the core of operational compliance.
+              </p>
+              <p className="text-sm font-bold text-accent uppercase tracking-[0.2em] pt-2 border-t border-white/5">
+                Target: 100% waste utilization and zero discharge outside the premises.
+              </p>
+            </div>
           </div>
         </div>
       </div>

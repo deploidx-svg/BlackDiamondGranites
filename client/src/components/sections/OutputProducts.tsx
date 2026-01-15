@@ -48,6 +48,13 @@ export default function OutputProducts() {
             </div>
           ))}
         </div>
+
+        {/* Content Enrichment */}
+        <div className="mt-16 max-w-4xl border-l-2 border-secondary pl-8">
+          <p className="text-lg text-muted-foreground leading-relaxed italic">
+            Recycled outputs are produced from granite dust, slurry, and rejected stone blocks. These materials meet construction standards for infrastructure, concrete, and paving applications while reducing dependence on natural river sand and virgin aggregates.
+          </p>
+        </div>
       </div>
     </section>
   );
