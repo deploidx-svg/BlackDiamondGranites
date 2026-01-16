@@ -37,7 +37,7 @@ export default function Sustainability() {
           <div className="lg:w-1/3 sticky top-24">
             <h2 className="text-4xl font-heading font-bold text-white mb-6">
               Built for <br/>
-              <span className="text-accent">Environmental Compliance</span>
+              <span className="text-tertiary">Environmental Compliance</span>
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
               The plant is engineered to meet and exceed environmental norms through advanced pollution control systems, efficient water management, and zero-waste processing.
@@ -56,7 +56,7 @@ export default function Sustainability() {
                 key={i} 
                 className="p-8 bg-background border border-white/5 hover:border-accent/30 transition-colors duration-300 rounded-lg group"
               >
-                <feature.icon className="w-10 h-10 text-secondary mb-6 group-hover:text-accent transition-colors" />
+                <feature.icon className="w-10 h-10 text-secondary mb-6 group-hover:text-tertiary transition-colors" />
                 <h3 className="text-xl font-bold text-white mb-3">{feature.title}</h3>
                 <p className="text-muted-foreground">{feature.desc}</p>
               </div>
@@ -68,13 +68,13 @@ export default function Sustainability() {
                 <h4 className="text-2xl font-heading font-bold text-white uppercase tracking-tight">Environmental Stewardship & Frameworks</h4>
                 <div className="grid md:grid-cols-2 gap-12">
                   <div className="space-y-4">
-                    <h5 className="text-accent font-bold uppercase tracking-wider text-xs">Regulatory Alignment</h5>
+                    <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Regulatory Alignment</h5>
                     <p className="text-sm text-muted-foreground leading-relaxed">
                       The facility is engineered to comply with the most stringent environmental regulations prescribed by the Karnataka State Pollution Control Board (KSPCB), MoEFCC, and the Construction & Demolition Waste Management Rules, 2016. Our systems are audited quarterly to ensure continuous adherence to national industrial standards.
                     </p>
                   </div>
                   <div className="space-y-4">
-                    <h5 className="text-accent font-bold uppercase tracking-wider text-xs">Zero Liquid Discharge (ZLD)</h5>
+                    <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Zero Liquid Discharge (ZLD)</h5>
                     <p className="text-sm text-muted-foreground leading-relaxed">
                       Our commitment to a Zero Discharge Policy is backed by high-capacity filter presses and automated slurry handling units. By converting slurry into value-added precast products, we eliminate the need for waste ponds, effectively protecting the local ecology and preventing groundwater contamination.
                     </p>
@@ -84,21 +84,21 @@ export default function Sustainability() {
 
               <div className="grid md:grid-cols-3 gap-8 pt-10 border-t border-white/5">
                 <div className="space-y-3">
-                  <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center text-accent">
+                  <div className="w-8 h-8 rounded-lg bg-tertiary/10 flex items-center justify-center text-tertiary">
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <h6 className="text-white font-bold text-xs uppercase">Compliance</h6>
                   <p className="text-[11px] text-muted-foreground">Full certification for C&D waste processing and mineral recycling.</p>
                 </div>
                 <div className="space-y-3">
-                  <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center text-accent">
+                  <div className="w-8 h-8 rounded-lg bg-tertiary/10 flex items-center justify-center text-tertiary">
                     <Wind className="w-5 h-5" />
                   </div>
                   <h6 className="text-white font-bold text-xs uppercase">Air Quality</h6>
                   <p className="text-[11px] text-muted-foreground">Dust suppression via automated misting and bag filter extraction.</p>
                 </div>
                 <div className="space-y-3">
-                  <div className="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center text-accent">
+                  <div className="w-8 h-8 rounded-lg bg-tertiary/10 flex items-center justify-center text-tertiary">
                     <Droplets className="w-5 h-5" />
                   </div>
                   <h6 className="text-white font-bold text-xs uppercase">Ecology</h6>
@@ -106,8 +106,8 @@ export default function Sustainability() {
                 </div>
               </div>
 
-              <div className="bg-accent/5 p-6 rounded-xl border border-accent/20">
-                <p className="text-sm font-bold text-accent uppercase tracking-[0.2em] text-center">
+              <div className="bg-tertiary/5 p-6 rounded-xl border border-tertiary/20">
+                <p className="text-sm font-bold text-tertiary uppercase tracking-[0.2em] text-center">
                   Operational Mandate: 100% waste utilization and zero environmental discharge outside the facility boundaries.
                 </p>
               </div>

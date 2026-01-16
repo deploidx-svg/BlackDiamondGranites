@@ -31,15 +31,19 @@ export default function Header() {
         </div>
         
         <nav className="hidden md:flex items-center gap-10 text-[11px] font-bold uppercase tracking-[0.2em]">
-          <a href="#" className="text-white hover:text-secondary transition-colors relative group">
-            Process
+          <a href="/" className="text-white hover:text-secondary transition-colors relative group">
+            Home
             <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-secondary transition-all group-hover:w-full"></span>
           </a>
-          <a href="#" className="text-white/70 hover:text-white transition-colors relative group">
-            Sustainability
+          <a href="/about" className="text-white/70 hover:text-white transition-colors relative group">
+            About
             <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-white transition-all group-hover:w-full"></span>
           </a>
-          <a href="#" className="text-white/70 hover:text-white transition-colors relative group">
+          <a href="/technology" className="text-white/70 hover:text-white transition-colors relative group">
+            Technology
+            <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-white transition-all group-hover:w-full"></span>
+          </a>
+          <a href="/products" className="text-white/70 hover:text-white transition-colors relative group">
             Products
             <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-white transition-all group-hover:w-full"></span>
           </a>

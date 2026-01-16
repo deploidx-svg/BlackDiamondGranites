@@ -140,7 +140,7 @@ const MachineAnimation = ({ type }: { type: string }) => {
             transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
             className="relative w-12 h-12"
           >
-            <RefreshCw className="w-full h-full text-accent/40" />
+            <RefreshCw className="w-full h-full text-tertiary/40" />
           </motion.div>
           <motion.div
             animate={{ scale: [1, 1.1, 1], opacity: [0.3, 0.6, 0.3] }}
@@ -157,7 +157,7 @@ const MachineAnimation = ({ type }: { type: string }) => {
             fill="none"
             stroke="currentColor"
             strokeWidth="2"
-            className="text-secondary/20"
+            className="text-tertiary/20"
           />
           {[...Array(5)].map((_, i) => (
             <motion.div
@@ -278,7 +278,7 @@ export default function ProcessFlow() {
                     </div>
                   </div>
 
-                  <h3 className="text-base font-bold text-white mb-1 uppercase tracking-wider group-hover:text-accent transition-colors">{step.title}</h3>
+                  <h3 className="text-base font-bold text-white mb-1 uppercase tracking-wider group-hover:text-tertiary transition-colors">{step.title}</h3>
                   {step.subtitle && <span className="text-[10px] text-secondary/60 uppercase tracking-widest block mb-3 font-medium">{step.subtitle}</span>}
                   
                   <div className="max-w-[180px]">
@@ -319,7 +319,7 @@ export default function ProcessFlow() {
                       
                       {/* Arrow Head */}
                       <div className={cn(
-                        "absolute text-accent/60",
+                        "absolute text-tertiary/60",
                         arrowType === 'right' && "right-0 top-1/2 -translate-y-1/2 translate-x-1/2",
                         arrowType === 'left' && "left-0 top-1/2 -translate-y-1/2 -translate-x-1/2",
                         arrowType === 'down' && "bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"
@@ -373,15 +373,15 @@ export default function ProcessFlow() {
             </h4>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="space-y-2">
-                <span className="text-accent font-bold text-lg">90%</span>
+                    <span className="text-tertiary font-bold text-lg">90%</span>
                 <p className="text-xs text-muted-foreground">Water recovery rate through automated filtration.</p>
               </div>
               <div className="space-y-2">
-                <span className="text-accent font-bold text-lg">ZLD</span>
+                    <span className="text-tertiary font-bold text-lg">ZLD</span>
                 <p className="text-xs text-muted-foreground">Zero Liquid Discharge protocol for environmental safety.</p>
               </div>
               <div className="space-y-2">
-                <span className="text-accent font-bold text-lg">Continuous</span>
+                    <span className="text-tertiary font-bold text-lg">Continuous</span>
                 <p className="text-xs text-muted-foreground">Recirculation loop minimizing external intake.</p>
               </div>
             </div>
@@ -390,9 +390,9 @@ export default function ProcessFlow() {
             </p>
           </div>
 
-          <div className="flex items-center gap-4 text-sm text-secondary font-mono bg-white/5 p-6 rounded-xl border border-secondary/10">
-            <div className="p-2 bg-accent/20 rounded-lg">
-              <RefreshCw className="w-4 h-4 text-accent animate-spin-slow" />
+              <div className="flex items-center gap-4 text-sm text-tertiary font-mono bg-white/5 p-6 rounded-xl border border-tertiary/10">
+              <div className="p-2 bg-tertiary/20 rounded-lg">
+              <RefreshCw className="w-4 h-4 text-tertiary animate-spin-slow" />
             </div>
             <div>
               <span className="uppercase tracking-widest font-bold text-[10px] block mb-1">Critical Technical Note:</span>
@@ -418,7 +418,7 @@ export default function ProcessFlow() {
                     <MachineAnimation type={step.animation || ''} />
                   </div>
                   <div>
-                    <span className="text-[10px] font-bold text-accent mb-1 block">STEP {index + 1}</span>
+                    <span className="text-[10px] font-bold text-tertiary mb-1 block">STEP {index + 1}</span>
                     <h3 className="text-lg font-bold text-white leading-tight">{step.title}</h3>
                   </div>
                 </div>

@@ -29,13 +29,13 @@ export default function OutputProducts() {
             <div key={i} className="group relative overflow-hidden h-[300px] border border-white/10 bg-card hover:bg-white/5 transition-colors duration-500">
               <div className="absolute inset-0 p-8 flex flex-col justify-between z-10">
                 <div>
-                  <h3 className="text-2xl font-bold text-white mb-1 group-hover:text-secondary transition-colors">{product.name}</h3>
-                  <span className="text-sm text-secondary/60 uppercase tracking-wider font-medium">{product.sub}</span>
+                  <h3 className="text-2xl font-bold text-white mb-1 group-hover:text-tertiary transition-colors">{product.name}</h3>
+                  <span className="text-sm text-tertiary/60 uppercase tracking-wider font-medium">{product.sub}</span>
                 </div>
                 
                 <div className="translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
                   <p className="text-sm text-gray-400 mb-4">{product.desc}</p>
-                  <span className="flex items-center text-accent text-sm font-medium">
+                  <span className="flex items-center text-tertiary text-sm font-medium">
                     View Specs <ArrowRight className="w-4 h-4 ml-2" />
                   </span>
                 </div>

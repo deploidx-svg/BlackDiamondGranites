@@ -35,7 +35,7 @@ export default function InvestorValue() {
             <div className="grid sm:grid-cols-2 gap-4">
               {values.map((item, i) => (
                 <div key={i} className="bg-background/50 border border-white/5 p-6 rounded-lg flex flex-col gap-4 hover:border-secondary/30 transition-colors">
-                  <div className="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-secondary">
+                  <div className="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-tertiary">
                     <item.icon className="w-6 h-6" />
                   </div>
                   <p className="text-white font-medium leading-snug">{item.text}</p>
@@ -43,7 +43,7 @@ export default function InvestorValue() {
               ))}
               
               <div className="col-span-1 sm:col-span-2 bg-accent/10 border border-accent/20 p-6 rounded-lg flex items-center justify-center text-center">
-                <p className="text-accent font-medium">Environmentally responsible revenue generation</p>
+                <p className="text-tertiary font-medium">Environmentally responsible revenue generation</p>
               </div>
             </div>
 
@@ -53,14 +53,14 @@ export default function InvestorValue() {
               
               <div className="grid gap-6">
                 <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
-                  <h5 className="text-secondary font-bold uppercase tracking-wider text-xs">Resource Efficiency & Scale</h5>
+                  <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Resource Efficiency & Scale</h5>
                   <p className="text-sm text-muted-foreground leading-relaxed">
                     The project leverages an existing 250 TPH crusher unit, significantly reducing initial capital expenditure while enabling large-scale recycling operations immediately. The facility sits on a strategic 6-acre land parcel, providing ample space for optimized stockyard management, high-volume water treatment systems, and future modular capacity expansion.
                   </p>
                 </div>
                 
                 <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
-                  <h5 className="text-secondary font-bold uppercase tracking-wider text-xs">Regulatory Advantage & Market Gap</h5>
+                  <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Regulatory Advantage & Market Gap</h5>
                   <p className="text-sm text-muted-foreground leading-relaxed">
                     With rapid urbanization in the region and increasing state-level restrictions on natural river sand mining, BlackDiamondGranites occupies a critical market gap. Our certified recycled materials provide a sustainable, compliant, and cost-effective alternative for Tier-1 infrastructure developers, ensuring consistent off-take and revenue stability.
                   </p>

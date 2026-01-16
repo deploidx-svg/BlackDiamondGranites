@@ -19,7 +19,7 @@
   --color-primary: hsl(0 0% 95%);
   --color-primary-foreground: hsl(0 0% 4%);
   
-  --color-secondary: hsl(0 0% 75%); /* Lighter Granite Silver */
+  --color-secondary: linear-gradient(135deg, hsl(200 40% 60%), hsl(180 35% 70%)); /* Ocean Blue Gradient */
   --color-secondary-foreground: hsl(0 0% 4%);
   
   --color-muted: hsl(0 0% 12%);
@@ -27,6 +27,9 @@
   
   --color-accent: hsl(150 15% 55%); /* Brighter, more vibrant Mineral Green */
   --color-accent-foreground: hsl(0 0% 98%);
+  
+  --color-tertiary: linear-gradient(135deg, hsl(35 60% 55%), hsl(45 50% 65%)); /* Warm Gold Gradient */
+  --color-tertiary-foreground: hsl(0 0% 4%);
   
   --color-destructive: hsl(0 60% 50%);
   --color-destructive-foreground: hsl(0 0% 98%);
@@ -68,5 +71,21 @@
   .bg-grid-white {
     background-image: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px);
     background-size: 30px 30px;
+  }
+
+  @keyframes very-slow-zoom {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.05);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  .animate-very-slow-zoom {
+    animation: very-slow-zoom 30s ease-in-out infinite;
   }
 }
