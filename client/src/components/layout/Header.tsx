@@ -35,6 +35,10 @@ export default function Header() {
             Home
             <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-secondary transition-all group-hover:w-full"></span>
           </a>
+          <a href="/impact-calculator" className="text-white/70 hover:text-white transition-colors relative group">
+            Impact Calculator
+            <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-white transition-all group-hover:w-full"></span>
+          </a>
           <a href="/about" className="text-white/70 hover:text-white transition-colors relative group">
             About
             <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-white transition-all group-hover:w-full"></span>
