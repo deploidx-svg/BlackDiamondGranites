@@ -83,11 +83,15 @@ export default function EnvironmentalImpactCalculator() {
                   <div className="relative">
                     <input
                       id="tons"
-                      type="number"
-                      value={tons}
-                      onChange={(e) => setTons(Math.max(0, parseInt(e.target.value) || 0))}
+                      type="text"
+                      inputMode="numeric"
+                      value={tons === 0 ? "" : tons.toString()}
+                      onChange={(e) => {
+                        const val = e.target.value.replace(/[^0-9]/g, "");
+                        setTons(val === "" ? 0 : parseInt(val));
+                      }}
                       className="w-full bg-background border border-white/10 rounded-xl px-6 py-4 text-white text-2xl font-bold focus:outline-none focus:border-accent/50 transition-colors"
-                      placeholder="Enter quantity in tons"
+                      placeholder="e.g., 1000"
                     />
                     <span className="absolute right-6 top-1/2 -translate-y-1/2 text-secondary font-bold text-sm tracking-widest">TONS</span>
                   </div>
