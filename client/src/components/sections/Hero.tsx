@@ -20,20 +20,20 @@ export default function Hero() {
         <div>
           <div className="mb-4 flex justify-center">
              <div className="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] uppercase tracking-[0.3em] text-tertiary font-bold backdrop-blur-sm">
-                Black Diamond Granites • Circular Economy
+                Black Diamond Granites • Environmental Infrastructure
              </div>
           </div>
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-heading font-bold tracking-tighter text-white mb-8 leading-[0.9]">
-            Zero-Waste <br/> <span className="text-tertiary italic font-light">Granite Recycling</span>
+            Granite Waste <br/> <span className="text-tertiary italic font-light">Recovery</span>
           </h1>
           <p className="text-sm md:text-base text-tertiary/60 font-medium tracking-wide max-w-2xl mx-auto mb-8 border-t border-white/5 pt-4">
-            A 250 TPH granite recycling facility operating on a 6-acre site, designed to align with circular economy and environmental compliance frameworks.
+            A 250 TPH granite recycling facility operating on a 6-acre site, engineered to prevent environmental damage by transforming waste into controlled, compliant construction resources while protecting groundwater and eliminating ecosystem destruction.
           </p>
         </div>
 
         <div className="max-w-3xl mx-auto">
           <p className="text-xl md:text-2xl text-white/80 font-light leading-relaxed mb-12">
-            Transforming granite waste into high-quality construction materials through a closed-loop, environmentally responsible recycling process.
+            Engineering granite waste into high-quality construction materials while preventing river sand mining destruction, eliminating slurry dumping contamination, and protecting groundwater through closed-loop water recovery and controlled residual management that safeguards ecosystems.
           </p>
         </div>
 

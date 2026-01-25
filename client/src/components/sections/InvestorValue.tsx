@@ -15,18 +15,18 @@ export default function InvestorValue() {
         <div className="flex flex-col lg:flex-row items-center gap-16">
           <div className="lg:w-1/2">
             <h2 className="text-4xl font-heading font-bold text-white mb-8 leading-tight">
-              Designed for <br/>
-              <span className="text-transparent bg-clip-text bg-linear-to-r from-secondary to-white">Long-Term Value</span>
+              Environmental <br/>
+              <span className="text-transparent bg-clip-text bg-linear-to-r from-secondary to-white">Infrastructure Investment</span>
             </h2>
             <div className="space-y-6">
               <p className="text-lg text-muted-foreground">
-                This facility represents a future-ready industrial model aligned with circular economy principles, regulatory frameworks, and sustainable infrastructure growth.
+                This facility represents a future-ready environmental infrastructure asset designed to prevent ecosystem damage while generating sustainable revenue through engineered waste recovery, groundwater protection, and elimination of destructive mining practices.
               </p>
               <div className="rounded-2xl overflow-hidden border border-white/10 shadow-inner my-8">
                 <img src={investorStock} alt="Investor Site Visit" className="w-full h-64 object-cover" />
               </div>
               <p className="text-lg text-muted-foreground">
-                We bridge the gap between industrial waste management and the growing demand for sustainable construction materials.
+                We bridge the gap between industrial waste management and environmental protection by eliminating river sand mining dependency, preventing slurry dumping, and protecting groundwater through closed-loop systems.
               </p>
             </div>
           </div>
@@ -60,9 +60,9 @@ export default function InvestorValue() {
                 </div>
                 
                 <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
-                  <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Regulatory Advantage & Market Gap</h5>
+                  <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Environmental Risk Mitigation & Market Gap</h5>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    With rapid urbanization in the region and increasing state-level restrictions on natural river sand mining, BlackDiamondGranites occupies a critical market gap. Our certified recycled materials provide a sustainable, compliant, and cost-effective alternative for Tier-1 infrastructure developers, ensuring consistent off-take and revenue stability.
+                    With rapid urbanization and increasing state-level restrictions on natural river sand mining, BlackDiamondGranites eliminates environmental damage by providing certified recycled materials that prevent ecosystem destruction. Our engineered waste recovery system offers a sustainable, compliant, and cost-effective alternative for Tier-1 infrastructure developers while protecting groundwater and eliminating slurry dumping.
                   </p>
                 </div>
 
@@ -81,7 +81,7 @@ export default function InvestorValue() {
               </div>
 
               <p className="text-lg font-bold text-white tracking-wide border-l-4 border-accent pl-6 py-2 italic bg-accent/5">
-                Designed for long-term operational stability, regulatory readiness, and sustainable revenue generation in the circular economy.
+                Engineered to prevent environmental damage while generating sustainable revenue through closed-loop waste recovery, groundwater protection, elimination of ecosystem-destructive practices, and safeguarding aquatic ecosystems from contamination.
               </p>
             </div>
           </div>

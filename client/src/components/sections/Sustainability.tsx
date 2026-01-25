@@ -36,11 +36,11 @@ export default function Sustainability() {
         <div className="flex flex-col lg:flex-row gap-16 items-start">
           <div className="lg:w-1/3 sticky top-24">
             <h2 className="text-4xl font-heading font-bold text-white mb-6">
-              Built for <br/>
-              <span className="text-tertiary">Environmental Compliance</span>
+              Environmental <br/>
+              <span className="text-tertiary">Infrastructure</span>
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              The plant is engineered to meet and exceed environmental norms through advanced pollution control systems, efficient water management, and zero-waste processing.
+              The facility is engineered to prevent environmental damage through advanced pollution control systems, closed-loop water recovery, and controlled residual management that protects groundwater, eliminates slurry dumping, and safeguards aquatic ecosystems from contamination.
             </p>
             <div className="rounded-xl overflow-hidden mb-8 border border-white/10 shadow-2xl">
               <img src={sustainableStock} alt="Sustainable Industrial Facility" className="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-700" />
@@ -68,15 +68,15 @@ export default function Sustainability() {
                 <h4 className="text-2xl font-heading font-bold text-white uppercase tracking-tight">Environmental Stewardship & Frameworks</h4>
                 <div className="grid md:grid-cols-2 gap-12">
                   <div className="space-y-4">
-                    <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Regulatory Alignment</h5>
+                    <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Environmental Risk Mitigation</h5>
                     <p className="text-sm text-muted-foreground leading-relaxed">
-                      The facility is engineered to comply with the most stringent environmental regulations prescribed by the Karnataka State Pollution Control Board (KSPCB), MoEFCC, and the Construction & Demolition Waste Management Rules, 2016. Our systems are audited quarterly to ensure continuous adherence to national industrial standards.
+                      The facility is engineered to prevent environmental damage by eliminating river sand mining dependency, preventing slurry dumping into waterways, and protecting groundwater through controlled residual management. Compliance with KSPCB, MoEFCC, and C&D Waste Management Rules, 2016 ensures ecosystem protection, prevents aquatic contamination, and maintains regulatory durability.
                     </p>
                   </div>
                   <div className="space-y-4">
-                    <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Zero Liquid Discharge (ZLD)</h5>
+                    <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Closed-Loop Water Recovery</h5>
                     <p className="text-sm text-muted-foreground leading-relaxed">
-                      Our commitment to a Zero Discharge Policy is backed by high-capacity filter presses and automated slurry handling units. By converting slurry into value-added precast products, we eliminate the need for waste ponds, effectively protecting the local ecology and preventing groundwater contamination.
+                      Our Zero Liquid Discharge system eliminates environmental contamination by treating and reusing 90% of process water. High-capacity filter presses convert slurry into controlled residuals, preventing groundwater pollution, eliminating hazardous waste ponds, and protecting aquatic ecosystems from contamination.
                     </p>
                   </div>
                 </div>
@@ -108,7 +108,7 @@ export default function Sustainability() {
 
               <div className="bg-tertiary/5 p-6 rounded-xl border border-tertiary/20">
                 <p className="text-sm font-bold text-tertiary uppercase tracking-[0.2em] text-center">
-                  Operational Mandate: 100% waste utilization and zero environmental discharge outside the facility boundaries.
+                  Environmental Mission: Prevent ecosystem damage by eliminating river sand mining destruction, stopping slurry dumping contamination, and protecting groundwater and aquatic ecosystems through engineered waste recovery and controlled residual management.
                 </p>
               </div>
             </div>

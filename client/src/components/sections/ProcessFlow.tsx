@@ -176,7 +176,7 @@ const MachineAnimation = ({ type }: { type: string }) => {
 };
 
 const steps = [
-  { id: 1, title: "Granite Waste Intake", icon: Truck, desc: "Raw material collection and initial quality check", animation: 'intake' },
+  { id: 1, title: "Granite Waste Intake – Quarry & Processing Waste", icon: Truck, desc: "Quarry & Processing Waste", animation: 'intake' },
   { id: 2, title: "Pre-Sorting", icon: Layers, desc: "Separation of large contaminants and grading", animation: 'sorting' },
   { id: 3, title: "Primary Crushing", subtitle: "(Jaw Crusher)", icon: Hammer, desc: "Size reduction for controlled material grading", animation: 'crushing' },
   { id: 4, title: "Crusher Screen", icon: Filter, desc: "Initial separation of material by size", animation: 'screening' },
@@ -184,10 +184,10 @@ const steps = [
   { id: 6, title: "Sand Washing", icon: Droplets, desc: "Washing removes impurities and recovers fines", animation: 'washing' },
   { id: 7, title: "Vibratin Screen", icon: Activity, desc: "Final precise sizing of aggregates and sand", animation: 'screening' },
   { id: 8, title: "Sand Washing", icon: Droplets, desc: "Additional washing phase for ultra-pure fines", animation: 'washing' },
-  { id: 9, title: "Saleable Products", icon: PackageCheck, desc: "Final certified products ready for dispatch", animation: 'stockpile' },
+  { id: 9, title: "Saleable Products – Aggregates & Washed Sand", icon: PackageCheck, desc: "Graded Aggregates & Washed Sand", animation: 'stockpile' },
   { id: 10, title: "Filter Press", icon: Pipette, desc: "Solid-liquid separation for waste management", animation: 'filter' },
   { id: 11, title: "Water Recycling", subtitle: "(Closed Loop)", icon: RefreshCw, desc: "Clarified water reused in washing cycle", animation: 'water' },
-  { id: 12, title: "Stockpile", icon: Layers, desc: "Organized storage of processed materials", animation: 'stockpile' },
+  { id: 12, title: "Stockpile – Segregated Inventory", icon: Layers, desc: "Segregated Product Stockpiles", animation: 'stockpile' },
 ];
 
 export default function ProcessFlow() {
@@ -203,10 +203,10 @@ export default function ProcessFlow() {
             className="lg:w-2/3"
           >
             <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-6 uppercase tracking-tighter">
-              Closed-Loop <span className="text-secondary">Recycling Process</span>
+              Environmental <span className="text-secondary">Infrastructure Process</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-              Recreated exact industrial workflow: a fully integrated, zero-waste model where granite waste is converted into certified construction materials.
+              Engineered environmental infrastructure workflow: a fully integrated system where granite waste is converted into certified construction materials while preventing ecosystem damage through closed-loop water recovery, groundwater protection, and elimination of destructive mining practices.
             </p>
           </motion.div>
           <div className="lg:w-1/3 rounded-xl overflow-hidden border border-white/5 h-32 w-full hidden lg:block relative group bg-card/50">
@@ -339,9 +339,9 @@ export default function ProcessFlow() {
         {/* Supporting Explanatory Text */}
         <div className="mt-20 max-w-4xl mx-auto border-t border-white/5 pt-12 space-y-12">
           <div className="space-y-6">
-            <h3 className="text-2xl font-heading font-bold text-white uppercase tracking-tight">Technical Architecture & Workflow</h3>
+            <h3 className="text-2xl font-heading font-bold text-white uppercase tracking-tight">Environmental Infrastructure Architecture & Workflow</h3>
             <p className="text-xl text-muted-foreground leading-relaxed">
-              The recycling process integrates crushing, screening, washing, and water recovery into a single closed-loop system. Granite waste, slurry, and rejected blocks are processed through multiple stages to produce construction-grade materials while ensuring zero liquid discharge and complete reuse of waste streams.
+              The environmental infrastructure system integrates crushing, screening, washing, and water recovery into a single closed-loop system. Granite waste, slurry, and rejected blocks are processed through multiple stages to produce construction-grade materials while preventing ecosystem damage through zero liquid discharge, groundwater protection, and elimination of destructive mining practices.
             </p>
           </div>
 
@@ -349,19 +349,19 @@ export default function ProcessFlow() {
             <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
               <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
                 <div className="w-1.5 h-1.5 rounded-full bg-accent" />
-                Phase I: Material Reduction
+                Phase I: Primary Material Processing
               </h4>
               <p className="text-sm leading-relaxed text-muted-foreground">
-                Initial processing begins with the intake of raw granite waste. Rejected blocks and debris are fed into a high-capacity jaw crusher. This stage is critical for achieving primary size reduction, breaking down massive waste into manageable fragments suitable for secondary processing. The system is calibrated to handle various hardness levels typical of premium granite.
+                Initial processing begins with the intake of raw granite waste. Rejected blocks and debris are fed into a high-capacity jaw crusher. This stage is critical for achieving primary size reduction, breaking down massive waste into manageable fragments suitable for secondary processing. The system is calibrated to handle various hardness levels typical of premium granite, ensuring consistent feed material for downstream operations while preventing environmental contamination through controlled processing that eliminates ecosystem destruction.
               </p>
             </div>
             <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
               <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
                 <div className="w-1.5 h-1.5 rounded-full bg-accent" />
-                Phase II: Classification & Washing
+                Phase II: Secondary Processing & Classification
               </h4>
               <p className="text-sm leading-relaxed text-muted-foreground">
-                Secondary crushing and vibrating screens further refine the material. The sand washing unit uses hydraulic classification to remove ultra-fine impurities and organic matter. This ensures that the resulting Manufactured Sand (M-Sand) and Plastering Sand (P-Sand) possess the ideal grain shape and purity required for high-strength concrete applications.
+                Secondary crushing and vibrating screens further refine the material. The sand washing unit uses hydraulic classification to remove ultra-fine impurities and organic matter. This ensures that the resulting Manufactured Sand (M-Sand) and Plastering Sand (P-Sand) possess the ideal grain shape and purity required for high-strength concrete applications, meeting industry specifications for construction aggregates while preventing ecosystem damage through controlled processing and eliminating destructive waste management practices.
               </p>
             </div>
           </div>
@@ -369,7 +369,7 @@ export default function ProcessFlow() {
           <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-6">
             <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
               <div className="w-1.5 h-1.5 rounded-full bg-accent" />
-              Closed-Loop Water Management
+              Water Recovery & Management
             </h4>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="space-y-2">
@@ -378,7 +378,7 @@ export default function ProcessFlow() {
               </div>
               <div className="space-y-2">
                     <span className="text-tertiary font-bold text-lg">ZLD</span>
-                <p className="text-xs text-muted-foreground">Zero Liquid Discharge protocol for environmental safety.</p>
+                <p className="text-xs text-muted-foreground">Zero Liquid Discharge protocol for environmental compliance.</p>
               </div>
               <div className="space-y-2">
                     <span className="text-tertiary font-bold text-lg">Continuous</span>
@@ -386,7 +386,7 @@ export default function ProcessFlow() {
               </div>
             </div>
             <p className="text-sm leading-relaxed text-muted-foreground border-t border-white/5 pt-6">
-              By recirculating process water and recovering mineral fines, the system eliminates traditional industrial waste runoff. Every cubic meter of water is accounted for, significantly reducing the environmental footprint and operational costs of the facility. Advanced hydraulic classification separates particles with precision, ensuring the final product rivals virgin river sand.
+              By recirculating process water and recovering mineral fines, the system eliminates traditional industrial waste runoff and prevents groundwater contamination. Every cubic meter of water is accounted for, significantly reducing the environmental footprint and operational costs of the facility. Advanced hydraulic classification separates particles with precision, ensuring the final product rivals virgin river sand while preventing ecosystem damage through controlled residual management, eliminating slurry dumping, and protecting aquatic ecosystems from contamination.
             </p>
           </div>
 
@@ -396,7 +396,7 @@ export default function ProcessFlow() {
             </div>
             <div>
               <span className="uppercase tracking-widest font-bold text-[10px] block mb-1">Critical Technical Note:</span>
-              <p className="text-xs opacity-80 leading-relaxed">Clarified water from the washing process is treated through high-pressure settling tanks and filter press systems, then pressurized for immediate reuse within the primary washing cycle.</p>
+              <p className="text-xs opacity-80 leading-relaxed">Clarified water from the washing process is treated through high-pressure settling tanks and filter press systems, then pressurized for immediate reuse within the primary washing cycle, optimizing water utilization while managing residual fines through controlled disposal.</p>
             </div>
           </div>
         </div>
