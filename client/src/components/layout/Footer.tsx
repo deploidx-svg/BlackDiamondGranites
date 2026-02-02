@@ -12,10 +12,10 @@ export default function Footer() {
           </div>
           
           <div className="mt-8 md:mt-0 flex gap-8">
-            <a href="#" className="text-sm text-gray-400 hover:text-white transition-colors">Investment</a>
-            <a href="#" className="text-sm text-gray-400 hover:text-white transition-colors">Technology</a>
-            <a href="#" className="text-sm text-gray-400 hover:text-white transition-colors">Compliance</a>
-            <a href="#" className="text-sm text-gray-400 hover:text-white transition-colors">Contact</a>
+            <a href="/#investors" className="text-sm text-gray-400 hover:text-white transition-colors">Investment</a>
+            <a href="/technology" className="text-sm text-gray-400 hover:text-white transition-colors">Technology</a>
+            <a href="/about" className="text-sm text-gray-400 hover:text-white transition-colors">Compliance</a>
+            <a href="/#contact" className="text-sm text-gray-400 hover:text-white transition-colors">Contact</a>
           </div>
         </div>
 

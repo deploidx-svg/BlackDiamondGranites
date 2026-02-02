@@ -55,7 +55,7 @@ export default function InvestorValue() {
                 <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
                   <h5 className="text-tertiary font-bold uppercase tracking-wider text-xs">Resource Efficiency & Scale</h5>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    The project leverages an existing 250 TPH crusher unit, significantly reducing initial capital expenditure while enabling large-scale recycling operations immediately. The facility sits on a strategic 6-acre land parcel, providing ample space for optimized stockyard management, high-volume water treatment systems, and future modular capacity expansion.
+                    The project integrates South India’s only super primary processing unit (550 TPH) within a total plant capacity of 800+ TPH, enabling high-throughput recycling operations with strong capital efficiency. The facility sits on a strategic 6-acre land parcel, providing ample space for optimized stockyard management, high-volume water treatment systems, and future modular capacity expansion.
                   </p>
                 </div>
                 

@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Package, Droplet, Ruler, Layers } from "lucide-react";
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
 export default function Products() {
   const products = [
@@ -36,6 +37,7 @@ export default function Products() {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
+      <Header />
       <div className="relative h-96 w-full overflow-hidden">
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-80 scale-105 animate-very-slow-zoom"
@@ -109,8 +111,8 @@ export default function Products() {
             <div className="bg-gradient-to-br from-accent/20 to-transparent rounded-2xl p-8">
               <div className="grid grid-cols-2 gap-6">
                 <div className="bg-white/10 p-6 rounded-lg">
-                  <div className="text-2xl font-bold text-white">250 TPH</div>
-                  <div className="text-secondary/60 text-sm">Processing Capacity</div>
+                  <div className="text-2xl font-bold text-white">800+ TPH</div>
+                  <div className="text-secondary/60 text-sm">Total Capacity</div>
                 </div>
                 <div className="bg-white/10 p-6 rounded-lg">
                   <div className="text-2xl font-bold text-white">6 Acres</div>
@@ -219,6 +221,8 @@ export default function Products() {
           </motion.div>
         </div>
       </div>
+
+      <Footer />
     </div>
   );
 }

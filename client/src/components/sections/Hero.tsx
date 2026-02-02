@@ -27,7 +27,7 @@ export default function Hero() {
             Granite Waste <br/> <span className="text-tertiary italic font-light">Recovery</span>
           </h1>
           <p className="text-sm md:text-base text-tertiary/60 font-medium tracking-wide max-w-2xl mx-auto mb-8 border-t border-white/5 pt-4">
-            A 250 TPH granite recycling facility operating on a 6-acre site, engineered to prevent environmental damage by transforming waste into controlled, compliant construction resources while protecting groundwater and eliminating ecosystem destruction.
+            South India’s only super primary processing unit (550 TPH) operating on a 6-acre site, delivering 800+ TPH total capacity while transforming granite waste into controlled, compliant construction resources that protect groundwater and prevent ecosystem damage.
           </p>
         </div>
 

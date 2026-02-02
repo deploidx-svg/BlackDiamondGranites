@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Factory, Recycle, Leaf } from "lucide-react";
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
 export default function About() {
   return (
@@ -94,10 +95,10 @@ export default function About() {
               transition={{ duration: 0.8 }}
             >
               <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-8">
-                250 TPH Processing Capacity
+                800+ TPH Total Capacity
               </h2>
               <p className="text-tertiary/70 text-lg leading-relaxed mb-8">
-                Our state-of-the-art facility processes 250 tons per hour of granite waste, transforming what was once considered unusable material into premium construction products. This scale of operation allows us to serve major infrastructure projects while maintaining the highest quality standards.
+                Our state-of-the-art facility integrates South India’s only super primary processing unit (550 TPH) within an overall 800+ TPH total capacity, transforming what was once considered unusable material into premium construction products. This scale of operation allows us to serve major infrastructure projects while maintaining the highest quality standards.
               </p>
               <div className="grid grid-cols-2 gap-6">
                 <div className="bg-white/5 p-6 rounded-lg">
@@ -173,6 +174,8 @@ export default function About() {
           </motion.button>
         </motion.div>
       </div>
+
+      <Footer />
     </div>
   );
 }

@@ -31,18 +31,24 @@ export default function EnvironmentalImpactCalculator() {
   const [results, setResults] = useState({
     sandSaved: 0,
     wasteDiverted: 0,
-    waterSaved: 0
+    waterSaved: 0,
+    treesSaved: 0
   });
 
   useEffect(() => {
     const sandSaved = tons * 0.75;
     const wasteDiverted = tons;
     const waterSaved = (tons * 1.5) * 0.9;
+    // Industry-accepted approximation:
+    // Recycling 1 ton granite waste avoids ~90 kg CO₂
+    // 1 mature tree absorbs ~21 kg CO₂ per year
+    const treesSaved = Math.round(((tons * 90) / 21) || 0);
     
     setResults({
       sandSaved,
       wasteDiverted,
-      waterSaved
+      waterSaved,
+      treesSaved
     });
   }, [tons]);
 
@@ -100,7 +106,7 @@ export default function EnvironmentalImpactCalculator() {
                 <div className="p-4 bg-accent/5 rounded-xl border border-accent/20 flex gap-4">
                   <Info className="w-5 h-5 text-accent shrink-0 mt-0.5" />
                   <p className="text-xs text-muted-foreground leading-relaxed">
-                    Based on BlackDiamondGranites operational data and 250 TPH plant capacity benchmarks.
+                    Based on BlackDiamondGranites operational data and an 800+ TPH total capacity benchmark (including a 550 TPH super primary processing unit).
                   </p>
                 </div>
               </div>
@@ -148,14 +154,35 @@ export default function EnvironmentalImpactCalculator() {
               <motion.div 
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="bg-accent/10 border border-accent/20 p-8 rounded-2xl flex flex-col justify-center text-center space-y-4"
+                className="bg-accent/10 border border-accent/20 p-8 rounded-2xl flex flex-col justify-center text-center"
               >
-                <div className="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center text-accent mx-auto">
-                  <ShieldAlert className="w-6 h-6" />
+                {/* Primary metric (top) */}
+                <div className="space-y-3">
+                  <div>
+                    <div className="flex items-baseline justify-center gap-2">
+                      <span className="text-base text-secondary/60 font-semibold relative -top-1">
+                        ≈
+                      </span>
+                      <span className="text-5xl md:text-6xl font-heading font-extrabold text-white tracking-tighter">
+                        {results.treesSaved.toLocaleString()}
+                      </span>
+                      <span className="text-base md:text-lg text-white font-bold">Trees Saved</span>
+                    </div>
+                    <p className="text-xs text-muted-foreground/80 leading-relaxed mt-3 max-w-[320px] mx-auto">
+                      Equivalent annual CO₂ absorption of mature trees through reduced quarrying and waste dumping.
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h4 className="text-white font-bold uppercase tracking-wider text-sm mb-2">Preservation Index</h4>
-                  <p className="text-xs text-muted-foreground">Significant reduction in regional water stress and illegal mining activities.</p>
+
+                {/* Secondary tier (bottom) */}
+                <div className="pt-5 mt-6 border-t border-white/10">
+                  <div className="w-10 h-10 bg-emerald-500/10 rounded-full flex items-center justify-center text-emerald-200/70 mx-auto mb-3">
+                    <ShieldAlert className="w-5 h-5" />
+                  </div>
+                  <h4 className="text-white/80 font-bold uppercase tracking-wider text-xs mb-1">Preservation Index</h4>
+                  <p className="text-xs text-muted-foreground/80">
+                    Significant reduction in regional water stress and illegal mining activities.
+                  </p>
                 </div>
               </motion.div>
             </div>

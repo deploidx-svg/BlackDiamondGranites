@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Settings, Zap, Shield, TrendingUp } from "lucide-react";
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
 export default function Technology() {
   return (
@@ -109,10 +110,10 @@ export default function Technology() {
               transition={{ duration: 0.8 }}
             >
               <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-8">
-                250 TPH Processing Line
+                Super Primary Processing Unit – 550 TPH
               </h2>
               <p className="text-tertiary/70 text-lg leading-relaxed mb-8">
-                Our advanced processing line handles 250 tons per hour with precision engineering and intelligent automation. Every component is designed for maximum throughput while maintaining the highest quality standards.
+                Our super primary processing unit delivers 550 tons per hour with precision engineering and intelligent automation. Integrated with downstream systems, the overall facility achieves 800+ TPH total capacity while maintaining stringent quality standards.
               </p>
               
               <div className="space-y-6">
@@ -204,6 +205,8 @@ export default function Technology() {
           </motion.button>
         </motion.div>
       </div>
+
+      <Footer />
     </div>
   );
 }
