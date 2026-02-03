@@ -109,10 +109,10 @@ export default function Technology() {
               transition={{ duration: 0.8 }}
             >
               <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-8">
-                250 TPH Processing Line
+                550 TPH Super Primary Line
               </h2>
               <p className="text-tertiary/70 text-lg leading-relaxed mb-8">
-                Our advanced processing line handles 250 tons per hour with precision engineering and intelligent automation. Every component is designed for maximum throughput while maintaining the highest quality standards.
+                Our super primary line handles 550 tons per hour with precision engineering and intelligent automation. With 800+ TPH total capacity across the facility, every component is designed for maximum throughput while maintaining strict product consistency.
               </p>
               
               <div className="space-y-6">

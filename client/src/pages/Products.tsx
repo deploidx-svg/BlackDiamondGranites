@@ -109,8 +109,8 @@ export default function Products() {
             <div className="bg-gradient-to-br from-accent/20 to-transparent rounded-2xl p-8">
               <div className="grid grid-cols-2 gap-6">
                 <div className="bg-white/10 p-6 rounded-lg">
-                  <div className="text-2xl font-bold text-white">250 TPH</div>
-                  <div className="text-secondary/60 text-sm">Processing Capacity</div>
+                  <div className="text-2xl font-bold text-white">800+ TPH</div>
+                  <div className="text-secondary/60 text-sm">Total Processing Capacity</div>
                 </div>
                 <div className="bg-white/10 p-6 rounded-lg">
                   <div className="text-2xl font-bold text-white">6 Acres</div>

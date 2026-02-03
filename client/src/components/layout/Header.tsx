@@ -6,27 +6,33 @@ export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
+    let ticking = false;
+    
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          setIsScrolled(window.scrollY > 50);
+          ticking = false;
+        });
+        ticking = true;
+      }
     };
-    window.addEventListener("scroll", handleScroll);
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
     <header 
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4",
-        isScrolled ? "bg-background/95 backdrop-blur-md border-b border-white/10 shadow-2xl py-3" : "bg-linear-to-b from-black/80 to-transparent"
+        "fixed top-0 left-0 right-0 z-50 transition-all duration-200 px-6 py-4",
+        isScrolled ? "bg-transparent backdrop-blur-xl border-b border-white/20 shadow-2xl py-3" : "bg-transparent backdrop-blur-xl border-b border-white/15"
       )}
     >
       <div className="container mx-auto flex justify-between items-center">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-linear-to-br from-white to-secondary rounded-sm rotate-45 flex items-center justify-center font-heading font-bold text-background text-lg shadow-[0_0_15px_rgba(255,255,255,0.1)]">
-            <span className="-rotate-45">BD</span>
-          </div>
           <span className="font-heading font-bold text-2xl tracking-tighter text-white uppercase italic leading-none">
-            BlackDiamond<span className="text-secondary not-italic font-light">Granites</span>
+            BlackDiamondGranites
           </span>
         </div>
         
@@ -45,6 +51,10 @@ export default function Header() {
           </a>
           <a href="/products" className="text-white/70 hover:text-white transition-colors relative group">
             Products
+            <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-white transition-all group-hover:w-full"></span>
+          </a>
+          <a href="/impact-calculator" className="text-white/70 hover:text-white transition-colors relative group">
+            Impact Calculator
             <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-white transition-all group-hover:w-full"></span>
           </a>
           <a href="#" className="text-white/70 hover:text-white transition-colors relative group">

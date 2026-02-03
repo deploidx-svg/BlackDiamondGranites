@@ -69,8 +69,23 @@
   }
 
   .bg-grid-white {
-    background-image: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px);
+    /* Grid / dots: texture only (≈ 6% white) */
+    background-image: radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
     background-size: 30px 30px;
+  }
+
+  /* Process Flow luminance system (controlled whites for dark UI hierarchy) */
+  .wf-title {
+    color: #f5f5f5; /* Primary attention */
+  }
+  .wf-icon {
+    color: rgba(255, 255, 255, 0.9); /* Activity signal */
+  }
+  .wf-meta {
+    color: rgba(255, 255, 255, 0.75); /* Informative, not dominant */
+  }
+  .wf-border {
+    border-color: rgba(255, 255, 255, 0.18); /* Structure without noise */
   }
 
   @keyframes very-slow-zoom {
@@ -88,4 +103,42 @@
   .animate-very-slow-zoom {
     animation: very-slow-zoom 30s ease-in-out infinite;
   }
+}
+
+/* Performance optimizations */
+* {
+  will-change: auto;
+}
+
+header {
+  will-change: transform, background-color;
+}
+
+button, a {
+  will-change: transform, background-color, border-color;
+}
+
+/* Optimize animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Reduce repaints */
+.container {
+  contain: layout style paint;
+}
+
+/* Optimize scroll performance */
+body {
+  overflow-anchor: auto;
+}
+
+/* Optimize images */
+img {
+  image-rendering: -webkit-optimize-contrast;
 }

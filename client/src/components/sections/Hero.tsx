@@ -19,21 +19,18 @@ export default function Hero() {
       <div className="relative z-30 container mx-auto px-6 text-center max-w-5xl">
         <div>
           <div className="mb-4 flex justify-center">
-             <div className="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] uppercase tracking-[0.3em] text-tertiary font-bold backdrop-blur-sm">
-                Black Diamond Granites • Circular Economy
+             <div className="px-4 py-1 bg-white/5 rounded-full text-[10px] uppercase tracking-[0.3em] text-tertiary font-bold backdrop-blur-sm">
              </div>
           </div>
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-heading font-bold tracking-tighter text-white mb-8 leading-[0.9]">
-            Zero-Waste <br/> <span className="text-tertiary italic font-light">Granite Recycling</span>
+            Precision <br/> <span className="text-tertiary italic font-light">Granite Recovery</span>
           </h1>
-          <p className="text-sm md:text-base text-tertiary/60 font-medium tracking-wide max-w-2xl mx-auto mb-8 border-t border-white/5 pt-4">
-            A 250 TPH granite recycling facility operating on a 6-acre site, designed to align with circular economy and environmental compliance frameworks.
-          </p>
+
         </div>
 
         <div className="max-w-3xl mx-auto">
           <p className="text-xl md:text-2xl text-white/80 font-light leading-relaxed mb-12">
-            Transforming granite waste into high-quality construction materials through a closed-loop, environmentally responsible recycling process.
+            South India’s only super primary granite processing unit (550 TPH, 800+ TPH total capacity) on a 6-acre integrated site. Built for a circular economy, it converts granite waste into high-quality construction materials through a closed-loop process. Reducing landfill impact, conserving natural resources, and meeting environmental standards.
           </p>
         </div>
 

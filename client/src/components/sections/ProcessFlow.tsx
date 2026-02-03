@@ -1,21 +1,27 @@
 import { motion } from "framer-motion";
-import { 
-  Truck, 
-  Layers, 
-  Hammer, 
-  Filter, 
-  Settings, 
-  Droplets, 
-  Activity, 
-  Pipette, 
-  RefreshCw, 
-  PackageCheck,
-  ChevronRight,
+import {
+  Activity,
   ChevronDown,
-  ChevronLeft
+  ChevronLeft,
+  ChevronRight,
+  Droplets,
+  Filter,
+  Hammer,
+  Layers,
+  PackageCheck,
+  Pipette,
+  RefreshCw,
+  Settings,
+  Truck,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import machineStock from '@assets/stock_images/industrial_stone_cru_30a75893.jpg';
+
+const IconBadge = ({ icon: Icon }: { icon: any }) => (
+  <div className="absolute bottom-2 right-2 z-20 rounded-lg border wf-border bg-background/60 backdrop-blur-sm p-1.5">
+    <Icon className="w-4 h-4 wf-icon" />
+  </div>
+);
 
 const MachineAnimation = ({ type }: { type: string }) => {
   switch (type) {
@@ -175,19 +181,126 @@ const MachineAnimation = ({ type }: { type: string }) => {
   }
 };
 
-const steps = [
-  { id: 1, title: "Granite Waste Intake", icon: Truck, desc: "Raw material collection and initial quality check", animation: 'intake' },
-  { id: 2, title: "Pre-Sorting", icon: Layers, desc: "Separation of large contaminants and grading", animation: 'sorting' },
-  { id: 3, title: "Primary Crushing", subtitle: "(Jaw Crusher)", icon: Hammer, desc: "Size reduction for controlled material grading", animation: 'crushing' },
-  { id: 4, title: "Crusher Screen", icon: Filter, desc: "Initial separation of material by size", animation: 'screening' },
-  { id: 5, title: "Screening", icon: Settings, desc: "Refined crushing for specific aggregate sizes", animation: 'screening' },
-  { id: 6, title: "Sand Washing", icon: Droplets, desc: "Washing removes impurities and recovers fines", animation: 'washing' },
-  { id: 7, title: "Vibratin Screen", icon: Activity, desc: "Final precise sizing of aggregates and sand", animation: 'screening' },
-  { id: 8, title: "Sand Washing", icon: Droplets, desc: "Additional washing phase for ultra-pure fines", animation: 'washing' },
-  { id: 9, title: "Saleable Products", icon: PackageCheck, desc: "Final certified products ready for dispatch", animation: 'stockpile' },
-  { id: 10, title: "Filter Press", icon: Pipette, desc: "Solid-liquid separation for waste management", animation: 'filter' },
-  { id: 11, title: "Water Recycling", subtitle: "(Closed Loop)", icon: RefreshCw, desc: "Clarified water reused in washing cycle", animation: 'water' },
-  { id: 12, title: "Stockpile", icon: Layers, desc: "Organized storage of processed materials", animation: 'stockpile' },
+type FlowStep = {
+  id: number;
+  title: string;
+  subtitle?: string;
+  icon: any;
+  desc: string;
+  animation?: string;
+  /** Micro-content lines shown to make each node feel “active” (no layout change) */
+  meta?: string[];
+  /** Marks final stages so they feel “resolved” */
+  state?: string;
+  /** Used to slightly differentiate repeated steps (e.g., Sand Washing) */
+  variantLabel?: string;
+};
+
+const steps: FlowStep[] = [
+  {
+    id: 1,
+    title: "Granite Waste Intake",
+    icon: Truck,
+    desc: "Raw material collection and initial quality check",
+    animation: "intake",
+    meta: ["Inbound inspection", "Pre-feed staging"],
+  },
+  {
+    id: 2,
+    title: "Pre-Sorting",
+    icon: Layers,
+    desc: "Separation of large contaminants and grading",
+    animation: "sorting",
+    meta: ["Remove contaminants", "Grade by size"],
+  },
+  {
+    id: 3,
+    title: "Primary Crushing",
+    subtitle: "Jaw Crusher",
+    icon: Hammer,
+    desc: "Size reduction for controlled material grading",
+    animation: "crushing",
+    meta: ["Jaw Crusher", "↓ Output: 40–60 mm"],
+  },
+  {
+    id: 4,
+    title: "Crusher Screen",
+    icon: Filter,
+    desc: "Initial separation of material by size",
+    animation: "screening",
+    meta: ["→ Fine material", "→ Oversize"],
+  },
+  {
+    id: 5,
+    title: "Screening",
+    icon: Settings,
+    desc: "Refined classification for specific aggregate sizes",
+    animation: "screening",
+    meta: ["Size cut control", "Recirculation gate"],
+  },
+  {
+    id: 6,
+    title: "Sand Washing",
+    variantLabel: "Primary",
+    icon: Droplets,
+    desc: "Washing removes impurities and recovers fines",
+    animation: "washing",
+    meta: ["Sand Washing — Primary", "Hydraulic classification"],
+  },
+  {
+    id: 7,
+    title: "Vibrating Screen",
+    icon: Activity,
+    desc: "Final precise sizing of aggregates and sand",
+    animation: "screening",
+    meta: ["Tight size tolerance", "Split by grade"],
+  },
+  {
+    id: 8,
+    title: "Sand Washing",
+    variantLabel: "Final",
+    icon: Droplets,
+    desc: "Additional washing phase for ultra-pure fines",
+    animation: "washing",
+    meta: ["Sand Washing — Final", "Ultra-pure fines"],
+  },
+  {
+    id: 9,
+    title: "Saleable Products",
+    icon: PackageCheck,
+    desc: "Final certified products ready for dispatch",
+    animation: "stockpile",
+    state: "Ready for Dispatch",
+    meta: ["Certified grading", "Packed / bulk"],
+  },
+  {
+    id: 10,
+    title: "Filter Press",
+    icon: Pipette,
+    desc: "Solid-liquid separation for waste management",
+    animation: "filter",
+    state: "Inventory Segregated",
+    meta: ["Slurry dewatered", "Fines recovered"],
+  },
+  {
+    id: 11,
+    title: "Water Recycling",
+    subtitle: "Closed Loop",
+    icon: RefreshCw,
+    desc: "Clarified water reused in washing cycle",
+    animation: "water",
+    state: "Closed Loop Active",
+    meta: ["Settling + filtration", "Reused in washing"],
+  },
+  {
+    id: 12,
+    title: "Stockpile",
+    icon: Layers,
+    desc: "Organized storage of processed materials",
+    animation: "stockpile",
+    state: "Process Complete",
+    meta: ["Batch tracking", "Dispatch queue"],
+  },
 ];
 
 export default function ProcessFlow() {
@@ -263,7 +376,7 @@ export default function ProcessFlow() {
                 <div className="relative z-10 flex flex-col items-center text-center">
                   {/* Step Card */}
                   <div className="relative w-32 h-32 mb-8">
-                    <div className="absolute inset-0 rounded-2xl bg-card border border-white/10 group-hover:border-accent/40 transition-all duration-500 shadow-lg group-hover:shadow-accent/5 overflow-hidden">
+                    <div className="absolute inset-0 rounded-2xl bg-card border wf-border group-hover:border-accent/40 transition-all duration-500 shadow-lg group-hover:shadow-accent/5 overflow-hidden">
                        <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-transparent via-secondary/20 to-transparent" />
                     </div>
 
@@ -271,21 +384,53 @@ export default function ProcessFlow() {
                     <div className="absolute inset-0 flex items-center justify-center p-4">
                       <MachineAnimation type={step.animation || ''} />
                     </div>
+
+                    {/* Icon signal (keeps nodes from reading “empty” on dark UI) */}
+                    <IconBadge icon={step.icon} />
                     
                     {/* Step Number Badge */}
-                    <div className="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-background border border-white/10 flex items-center justify-center text-[10px] font-bold text-secondary z-20">
+                    <div className="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-background border wf-border flex items-center justify-center text-[10px] font-bold text-secondary z-20">
                       {String(index + 1).padStart(2, '0')}
                     </div>
                   </div>
 
-                  <h3 className="text-base font-bold text-white mb-1 uppercase tracking-wider group-hover:text-tertiary transition-colors">{step.title}</h3>
-                  {step.subtitle && <span className="text-[10px] text-secondary/60 uppercase tracking-widest block mb-3 font-medium">{step.subtitle}</span>}
-                  
-                  <div className="max-w-[180px]">
-                    <p className="text-[11px] text-muted-foreground leading-relaxed opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                  <h3 className="text-base font-bold wf-title mb-1 uppercase tracking-wider group-hover:text-tertiary transition-colors">
+                    {step.title}
+                  </h3>
+
+                  {(step.subtitle || step.variantLabel) && (
+                    <span className="text-[10px] text-secondary/60 uppercase tracking-widest block mb-2 font-medium">
+                      {step.subtitle ?? (step.variantLabel ? `— ${step.variantLabel}` : null)}
+                    </span>
+                  )}
+
+                  {/* Micro-content: always visible, small, controlled whites */}
+                  {step.meta?.length ? (
+                    <div className="max-w-[180px] space-y-1">
+                      {step.meta.slice(0, 2).map((line) => (
+                        <div key={line} className="text-[11px] wf-meta leading-snug">
+                          {line}
+                        </div>
+                      ))}
+                    </div>
+                  ) : null}
+
+                  {/* Description: keep hover-reveal (as-is), but make it legible when shown */}
+                  <div className="max-w-[180px] mt-2">
+                    <p className="text-[11px] text-muted-foreground/90 leading-relaxed opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
                       {step.desc}
                     </p>
                   </div>
+
+                  {/* End-state labels (09–12) to visually “settle” the workflow */}
+                  {step.state && (
+                    <div className="mt-3 inline-flex items-center gap-2 rounded-full border wf-border bg-white/[0.03] px-3 py-1">
+                      <span className="w-1.5 h-1.5 rounded-full bg-tertiary" />
+                      <span className="text-[10px] uppercase tracking-widest wf-meta font-semibold">
+                        {step.state}
+                      </span>
+                    </div>
+                  )}
                 </div>
 
                 {/* Animated Connectors */}
@@ -297,8 +442,9 @@ export default function ProcessFlow() {
                     arrowType === 'down' && "top-32 left-1/2 -translate-x-1/2 w-1 h-32"
                   )}>
                     <div className={cn(
-                      "relative bg-white/[0.03]",
-                      (arrowType === 'right' || arrowType === 'left') ? "w-32 h-[1px]" : "w-[1px] h-32"
+                      /* Main flow lines: solid, brighter, slightly thicker */
+                      "relative bg-white/90",
+                      (arrowType === 'right' || arrowType === 'left') ? "w-32 h-[2px]" : "w-[2px] h-32"
                     )}>
                       {/* Flow Pulse */}
                       <motion.div
@@ -312,14 +458,14 @@ export default function ProcessFlow() {
                         }}
                         transition={{ duration: 2.5, repeat: Infinity, ease: "linear" }}
                         className={cn(
-                          "absolute bg-accent/40 shadow-[0_0_15px_hsl(var(--color-accent))]",
+                          "absolute bg-accent/55 shadow-[0_0_15px_hsl(var(--color-accent))]",
                           (arrowType === 'right' || arrowType === 'left') ? "h-full w-16" : "w-full h-16"
                         )}
                       />
                       
                       {/* Arrow Head */}
                       <div className={cn(
-                        "absolute text-tertiary/60",
+                        "absolute wf-icon",
                         arrowType === 'right' && "right-0 top-1/2 -translate-y-1/2 translate-x-1/2",
                         arrowType === 'left' && "left-0 top-1/2 -translate-y-1/2 -translate-x-1/2",
                         arrowType === 'down' && "bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"

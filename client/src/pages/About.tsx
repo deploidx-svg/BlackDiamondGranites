@@ -94,10 +94,10 @@ export default function About() {
               transition={{ duration: 0.8 }}
             >
               <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-8">
-                250 TPH Processing Capacity
+                800+ TPH Total Processing Capacity
               </h2>
               <p className="text-tertiary/70 text-lg leading-relaxed mb-8">
-                Our state-of-the-art facility processes 250 tons per hour of granite waste, transforming what was once considered unusable material into premium construction products. This scale of operation allows us to serve major infrastructure projects while maintaining the highest quality standards.
+                Our facility is anchored by South India’s only super primary processing unit (550 TPH) and engineered for 800+ TPH total capacity, transforming granite waste into premium construction products at scale. This throughput allows us to serve major infrastructure projects while maintaining strict quality discipline.
               </p>
               <div className="grid grid-cols-2 gap-6">
                 <div className="bg-white/5 p-6 rounded-lg">
