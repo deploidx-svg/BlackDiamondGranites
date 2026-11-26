@@ -9,28 +9,28 @@ const CalculatorCard = ({ icon: Icon, title, value, unit, subtitle, index }: { i
     initial={{ opacity: 0, y: 20 }}
     animate={{ opacity: 1, y: 0 }}
     transition={{ delay: index * 0.1 }}
-    className="bg-gradient-to-br from-card/50 to-card/30 border border-white/10 rounded-xl p-6 hover:border-accent/30 transition-all duration-300 group h-full"
+    className="bg-[#fbf7ef] border border-emerald-200/70 rounded-xl p-6 hover:border-emerald-300 transition-all duration-300 group h-full"
   >
     <div className="flex items-center justify-between mb-4">
-      <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center text-secondary group-hover:text-accent transition-colors">
+      <div className="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center text-emerald-700 group-hover:text-emerald-800 transition-colors">
         <Icon className="w-5 h-5" />
       </div>
       <div className="text-right">
         <div className="text-xs text-muted-foreground font-medium uppercase tracking-wider">Metric</div>
-        <div className="text-xs font-bold text-secondary">{index + 1}</div>
+        <div className="text-xs font-bold text-emerald-700">{index + 1}</div>
       </div>
     </div>
     
     <div className="space-y-2">
-      <h3 className="text-xs font-semibold text-white/80 uppercase tracking-wider">{title}</h3>
+      <h3 className="text-xs font-semibold text-emerald-800 uppercase tracking-wider">{title}</h3>
       <div className="flex items-baseline gap-2">
-        <span className="text-2xl md:text-3xl font-heading font-extrabold text-white tracking-tighter">{value}</span>
-        <span className="text-xs text-secondary font-medium">{unit}</span>
+        <span className="text-2xl md:text-3xl font-heading font-extrabold text-slate-900 tracking-tighter">{value}</span>
+        <span className="text-xs text-emerald-700 font-medium">{unit}</span>
       </div>
     </div>
     
-    <div className="mt-4 pt-3 border-t border-white/10">
-      <p className="text-xs text-muted-foreground leading-relaxed">
+    <div className="mt-4 pt-3 border-t border-emerald-200/60">
+      <p className="text-xs text-slate-600 leading-relaxed">
         {subtitle}
       </p>
     </div>
@@ -39,17 +39,17 @@ const CalculatorCard = ({ icon: Icon, title, value, unit, subtitle, index }: { i
 
 const InputField = ({ label, value, onChange, unit, placeholder }: { label: string, value: string, onChange: (e: React.ChangeEvent<HTMLInputElement>) => void, unit: string, placeholder: string }) => (
   <div className="space-y-3">
-    <label className="block text-xs font-semibold text-white/80 uppercase tracking-wider">{label}</label>
+    <label className="block text-xs font-semibold text-emerald-800 uppercase tracking-wider">{label}</label>
     <div className="relative group">
       <input
         type="text"
         inputMode="numeric"
         value={value}
         onChange={onChange}
-        className="w-full bg-background/50 border border-white/15 rounded-lg px-4 py-3 text-white font-medium text-lg focus:outline-none focus:border-accent/50 transition-all duration-200 placeholder:text-white/30 group-hover:border-white/25"
+        className="w-full bg-white/80 border border-emerald-200/80 rounded-lg px-4 py-3 text-slate-900 font-medium text-lg focus:outline-none focus:border-emerald-400 transition-all duration-200 placeholder:text-slate-400 group-hover:border-emerald-300"
         placeholder={placeholder}
       />
-      <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-secondary/70 font-medium tracking-wider">{unit}</span>
+      <span className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-emerald-700 font-medium tracking-wider">{unit}</span>
     </div>
   </div>
 );
@@ -88,7 +88,7 @@ export default function EnvironmentalImpactCalculator() {
   }, [tons]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-background via-background/95 to-background text-foreground overflow-x-hidden">
+    <div className="min-h-screen bg-[#f6f1e8] text-slate-900 overflow-x-hidden">
       <Header />
       
       <main className="pt-24 pb-16">
@@ -101,14 +101,14 @@ export default function EnvironmentalImpactCalculator() {
               className="text-center"
             >
               <div className="flex items-center justify-center gap-4 mb-4">
-                <Calculator className="w-8 h-8 text-secondary" />
-                <div className="w-px h-8 bg-white/20" />
-                <TrendingUp className="w-8 h-8 text-accent" />
+                <Calculator className="w-8 h-8 text-emerald-700" />
+                <div className="w-px h-8 bg-emerald-200" />
+                <TrendingUp className="w-8 h-8 text-emerald-600" />
               </div>
-              <h1 className="text-3xl md:text-5xl font-heading font-bold text-white mb-4 tracking-tighter">
-                Environmental <span className="text-secondary italic font-light">Impact Calculator</span>
+              <h1 className="text-3xl md:text-5xl font-heading font-bold text-emerald-800 mb-4 tracking-tighter">
+                Environmental <span className="text-emerald-600 italic font-light">Impact Calculator</span>
               </h1>
-              <p className="text-sm md:text-base text-muted-foreground leading-relaxed max-w-3xl mx-auto">
+              <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-3xl mx-auto">
                 Translate industrial recycling operations into measurable environmental preservation metrics. 
                 Quantify the impact of every ton of granite waste diverted from dumping and recycled into construction-grade material.
               </p>
@@ -123,7 +123,7 @@ export default function EnvironmentalImpactCalculator() {
               transition={{ duration: 0.6 }}
               className="lg:col-span-4 space-y-6"
             >
-              <div className="bg-gradient-to-br from-card/50 to-card/30 border border-white/10 rounded-xl p-6 shadow-lg">
+              <div className="bg-[#fbf7ef] border border-emerald-200/70 rounded-xl p-6 shadow-lg">
                 <div className="space-y-6">
                   <InputField
                     label="Granite Waste Processed"
@@ -136,9 +136,9 @@ export default function EnvironmentalImpactCalculator() {
                     placeholder="e.g., 1000"
                   />
                   
-              <div className="p-4 bg-accent/10 rounded-lg border border-accent/20 flex gap-3">
-                <Info className="w-4 h-4 text-accent shrink-0 mt-0.5" />
-                <div className="text-xs text-muted-foreground leading-relaxed space-y-2">
+              <div className="p-4 bg-emerald-50 rounded-lg border border-emerald-200 flex gap-3">
+                <Info className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
+                <div className="text-xs text-slate-600 leading-relaxed space-y-2">
                   <div>
                     <strong>CO₂ Intensity Calculation:</strong>
                   </div>
@@ -148,7 +148,7 @@ export default function EnvironmentalImpactCalculator() {
                     <div>• Conservative ESG buffer applied for auxiliary loads</div>
                     <div>• Final reported CO₂ intensity: ~7 kg CO₂ per tonne</div>
                   </div>
-                  <div className="pt-2 border-t border-white/20">
+                  <div className="pt-2 border-t border-emerald-200/70">
                     Based on BlackDiamondGranites operational data and an 800+ TPH total capacity benchmark (including a 550 TPH super primary processing unit).
                   </div>
                 </div>
@@ -156,16 +156,16 @@ export default function EnvironmentalImpactCalculator() {
                 </div>
               </div>
 
-              <div className="bg-gradient-to-br from-card/50 to-card/30 border border-white/10 rounded-xl p-6">
-                <h3 className="text-xs font-semibold text-white/80 uppercase tracking-wider mb-4">Environmental Indicators</h3>
+              <div className="bg-[#fbf7ef] border border-emerald-200/70 rounded-xl p-6">
+                <h3 className="text-xs font-semibold text-emerald-800 uppercase tracking-wider mb-4">Environmental Indicators</h3>
                 <div className="space-y-2">
                   {[
                     "Reduced river sand mining",
                     "Reduced slurry dumping and groundwater contamination",
                     "Reduced dependency on virgin aggregates"
                   ].map((indicator, i) => (
-                    <div key={i} className="flex items-center gap-2 text-xs text-muted-foreground">
-                      <ArrowRight className="w-3 h-3 text-accent" />
+                    <div key={i} className="flex items-center gap-2 text-xs text-slate-600">
+                      <ArrowRight className="w-3 h-3 text-emerald-600" />
                       <span>{indicator}</span>
                     </div>
                   ))}
@@ -204,31 +204,31 @@ export default function EnvironmentalImpactCalculator() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.3 }}
-                  className="bg-gradient-to-br from-emerald-500/10 to-emerald-600/5 border border-emerald-500/20 rounded-xl p-6 flex flex-col justify-center text-center h-full"
+                  className="bg-[#f3f8f1] border border-emerald-200/70 rounded-xl p-6 flex flex-col justify-center text-center h-full"
                 >
                   <div className="space-y-3">
                     <div className="flex items-baseline justify-center gap-2">
-                      <span className="text-xs text-emerald-300/70 font-semibold">
+                      <span className="text-xs text-emerald-600 font-semibold">
                         ≈
                       </span>
-                      <span className="text-3xl md:text-4xl font-heading font-extrabold text-white tracking-tighter">
+                      <span className="text-3xl md:text-4xl font-heading font-extrabold text-slate-900 tracking-tighter">
                         {results.treesSaved.toLocaleString()}
                       </span>
-                      <span className="text-sm text-white font-medium">Trees Saved</span>
+                      <span className="text-sm text-emerald-800 font-medium">Trees Saved</span>
                     </div>
-                    <p className="text-xs text-muted-foreground leading-relaxed">
+                    <p className="text-xs text-slate-600 leading-relaxed">
                       Equivalent annual CO₂ absorption of mature trees through reduced quarrying and waste dumping.
                     </p>
                   </div>
 
-                  <div className="mt-4 pt-3 border-t border-white/10">
+                  <div className="mt-4 pt-3 border-t border-emerald-200/70">
                     <div className="flex items-center justify-center gap-3">
-                      <div className="w-8 h-8 bg-emerald-500/10 rounded-lg flex items-center justify-center text-emerald-300">
+                      <div className="w-8 h-8 bg-emerald-100 rounded-lg flex items-center justify-center text-emerald-700">
                         <ShieldAlert className="w-4 h-4" />
                       </div>
                       <div className="text-left">
-                        <h4 className="text-xs text-white/80 font-semibold uppercase tracking-wider">Preservation Index</h4>
-                        <p className="text-xs text-muted-foreground">
+                        <h4 className="text-xs text-emerald-800 font-semibold uppercase tracking-wider">Preservation Index</h4>
+                        <p className="text-xs text-slate-600">
                           Significant reduction in regional water stress and illegal mining activities.
                         </p>
                       </div>
@@ -239,8 +239,8 @@ export default function EnvironmentalImpactCalculator() {
             </div>
           </div>
 
-          <div className="max-w-5xl mx-auto mt-12 p-6 border-t border-white/10">
-            <p className="text-xs text-muted-foreground leading-relaxed text-center">
+          <div className="max-w-5xl mx-auto mt-12 p-6 border-t border-emerald-200/70">
+            <p className="text-xs text-slate-600 leading-relaxed text-center">
               Disclaimer: Figures are indicative estimates based on industry averages and plant recovery efficiencies. 
               Actual results may vary depending on material characteristics and operating conditions. 
               Environmental protection achieved through precision engineering.

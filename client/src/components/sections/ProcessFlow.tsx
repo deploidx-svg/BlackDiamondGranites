@@ -18,7 +18,7 @@ import { cn } from "@/lib/utils";
 import machineStock from '@assets/stock_images/industrial_stone_cru_30a75893.jpg';
 
 const IconBadge = ({ icon: Icon }: { icon: any }) => (
-  <div className="absolute bottom-2 right-2 z-20 rounded-lg border wf-border bg-background/60 backdrop-blur-sm p-1.5">
+  <div className="absolute bottom-2 right-2 z-20 rounded-lg border wf-border bg-[#F7F7F7]/80 backdrop-blur-sm p-1.5">
     <Icon className="w-4 h-4 wf-icon" />
   </div>
 );
@@ -34,7 +34,7 @@ const MachineAnimation = ({ type }: { type: string }) => {
             className="flex gap-2"
           >
             {[...Array(3)].map((_, i) => (
-              <div key={i} className="w-4 h-4 bg-secondary/40 rounded-sm rotate-45" />
+              <div key={i} className="w-4 h-4 bg-[#6B6B6B]/30 rounded-sm rotate-45" />
             ))}
           </motion.div>
         </div>
@@ -45,12 +45,12 @@ const MachineAnimation = ({ type }: { type: string }) => {
           <motion.div 
             animate={{ x: [-15, 15] }}
             transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-            className="w-16 h-2 bg-white/20 rounded-full relative"
+            className="w-16 h-2 bg-[#6B6B6B]/20 rounded-full relative"
           >
             <motion.div 
               animate={{ opacity: [0, 1, 0], x: [0, 10] }}
               transition={{ duration: 1, repeat: Infinity }}
-              className="absolute -top-4 left-4 w-4 h-4 bg-secondary/40 rounded-sm" 
+              className="absolute -top-4 left-4 w-4 h-4 bg-[#2E6F57]/35 rounded-sm" 
             />
           </motion.div>
         </div>
@@ -61,16 +61,16 @@ const MachineAnimation = ({ type }: { type: string }) => {
           <motion.div 
             animate={{ scaleY: [1, 0.5, 1], y: [0, 8, 0] }}
             transition={{ duration: 0.6, repeat: Infinity, ease: "easeInOut" }}
-            className="w-12 h-8 bg-secondary/40 rounded-t-lg border-x border-white/20"
+            className="w-12 h-8 bg-[#6B6B6B]/25 rounded-t-lg border-x border-[#6B6B6B]/30"
           />
-          <div className="absolute bottom-4 w-14 h-2 bg-white/20 rounded-full" />
+          <div className="absolute bottom-4 w-14 h-2 bg-[#6B6B6B]/20 rounded-full" />
           {[...Array(6)].map((_, i) => (
             <motion.div
               key={i}
               initial={{ opacity: 0, y: 0 }}
               animate={{ opacity: [0, 1, 0], y: [0, 20], x: (i - 2.5) * 6 }}
               transition={{ duration: 0.4, repeat: Infinity, delay: i * 0.1 }}
-              className="absolute bottom-6 w-1.5 h-1.5 bg-secondary rounded-full"
+              className="absolute bottom-6 w-1.5 h-1.5 bg-[#2E6F57]/50 rounded-full"
             />
           ))}
         </div>
@@ -81,14 +81,14 @@ const MachineAnimation = ({ type }: { type: string }) => {
           <motion.div
             animate={{ rotate: [-2, 2, -2], y: [-1, 1, -1] }}
             transition={{ duration: 0.05, repeat: Infinity }}
-            className="w-16 h-1.5 bg-white/20 rounded-full rotate-12"
+            className="w-16 h-1.5 bg-[#6B6B6B]/20 rounded-full rotate-12"
           />
           {[...Array(8)].map((_, i) => (
             <motion.div
               key={i}
               animate={{ y: [0, 25], opacity: [0, 1, 0] }}
               transition={{ duration: 0.5, repeat: Infinity, delay: i * 0.15 }}
-              className="absolute top-1/2 w-1 h-1 bg-secondary/40 rounded-full"
+              className="absolute top-1/2 w-1 h-1 bg-[#2E6F57]/35 rounded-full"
               style={{ left: `${15 + i * 10}%` }}
             />
           ))}
@@ -100,9 +100,9 @@ const MachineAnimation = ({ type }: { type: string }) => {
           <motion.div
             animate={{ rotate: 360 }}
             transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
-            className="w-14 h-14 border-2 border-dashed border-accent/30 rounded-full flex items-center justify-center"
+            className="w-14 h-14 border-2 border-dashed border-[#2E6F57]/30 rounded-full flex items-center justify-center"
           >
-             <div className="w-4 h-4 bg-accent/40 rounded-full animate-pulse" />
+             <div className="w-4 h-4 bg-[#2E6F57]/40 rounded-full animate-pulse" />
           </motion.div>
           {[...Array(12)].map((_, i) => (
             <motion.div
@@ -113,7 +113,7 @@ const MachineAnimation = ({ type }: { type: string }) => {
                 y: Math.sin(i * 30) * 20
               }}
               transition={{ duration: 0.8, repeat: Infinity, delay: i * 0.05 }}
-              className="absolute w-1.5 h-1.5 bg-accent/50 rounded-full"
+              className="absolute w-1.5 h-1.5 bg-[#2E6F57]/50 rounded-full"
             />
           ))}
         </div>
@@ -121,20 +121,20 @@ const MachineAnimation = ({ type }: { type: string }) => {
     case 'filter':
       return (
         <div className="relative w-full h-full flex items-center justify-center">
-          <div className="w-12 h-12 border border-white/10 rounded-lg flex flex-col overflow-hidden">
+          <div className="w-12 h-12 border border-[#6B6B6B]/25 rounded-lg flex flex-col overflow-hidden">
             {[...Array(4)].map((_, i) => (
               <motion.div
                 key={i}
                 animate={{ x: [-40, 40] }}
                 transition={{ duration: 2, repeat: Infinity, delay: i * 0.5 }}
-                className="h-1/4 w-full bg-secondary/20 border-b border-white/5"
+                className="h-1/4 w-full bg-[#6B6B6B]/15 border-b border-[#6B6B6B]/10"
               />
             ))}
           </div>
           <motion.div
             animate={{ opacity: [0.2, 0.8, 0.2] }}
             transition={{ duration: 1, repeat: Infinity }}
-            className="absolute bottom-0 w-8 h-1 bg-accent/40 blur-sm"
+            className="absolute bottom-0 w-8 h-1 bg-[#2E6F57]/35 blur-sm"
           />
         </div>
       );
@@ -146,12 +146,12 @@ const MachineAnimation = ({ type }: { type: string }) => {
             transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
             className="relative w-12 h-12"
           >
-            <RefreshCw className="w-full h-full text-tertiary/40" />
+            <RefreshCw className="w-full h-full text-[#2E6F57]/40" />
           </motion.div>
           <motion.div
             animate={{ scale: [1, 1.1, 1], opacity: [0.3, 0.6, 0.3] }}
             transition={{ duration: 2, repeat: Infinity }}
-            className="absolute inset-0 bg-accent/5 rounded-full blur-xl"
+            className="absolute inset-0 bg-[#2E6F57]/10 rounded-full blur-xl"
           />
         </div>
       );
@@ -163,17 +163,17 @@ const MachineAnimation = ({ type }: { type: string }) => {
             fill="none"
             stroke="currentColor"
             strokeWidth="2"
-            className="text-tertiary/20"
+            className="text-[#6B6B6B]/30"
           />
           {[...Array(5)].map((_, i) => (
             <motion.div
               key={i}
               animate={{ y: [-20, 0], opacity: [0, 1] }}
               transition={{ duration: 1, repeat: Infinity, delay: i * 0.4 }}
-              className="absolute top-4 w-2 h-2 bg-secondary/40 rounded-full"
+              className="absolute top-4 w-2 h-2 bg-[#2E6F57]/35 rounded-full"
             />
           ))}
-          <div className="absolute bottom-4 w-16 h-12 bg-secondary/10 rounded-t-full blur-md" />
+          <div className="absolute bottom-4 w-16 h-12 bg-[#6B6B6B]/15 rounded-t-full blur-md" />
         </div>
       );
     default:
@@ -305,8 +305,8 @@ const steps: FlowStep[] = [
 
 export default function ProcessFlow() {
   return (
-    <section className="py-24 bg-background relative overflow-hidden bg-grid-white">
-      <div className="absolute inset-0 bg-linear-to-b from-background via-transparent to-background pointer-events-none" />
+    <section className="py-24 bg-[#F7F7F7] relative overflow-hidden">
+      <div className="absolute inset-0 bg-linear-to-b from-[#F7F7F7] via-transparent to-[#F7F7F7] pointer-events-none" />
       <div className="container mx-auto px-6">
         <div className="flex flex-col lg:flex-row gap-12 items-end mb-20">
           <motion.div 
@@ -315,16 +315,16 @@ export default function ProcessFlow() {
             viewport={{ once: true }}
             className="lg:w-2/3"
           >
-            <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-6 uppercase tracking-tighter">
-              Closed-Loop <span className="text-secondary">Recycling Process</span>
+            <h2 className="text-4xl md:text-5xl font-heading font-bold text-[#2E6F57] mb-6 uppercase tracking-tighter">
+              Closed-Loop <span className="text-[#2E6F57]">Recycling Process</span>
             </h2>
-            <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
+            <p className="text-lg text-[#6B6B6B] leading-relaxed max-w-2xl">
               Recreated exact industrial workflow: a fully integrated, zero-waste model where granite waste is converted into certified construction materials.
             </p>
           </motion.div>
-          <div className="lg:w-1/3 rounded-xl overflow-hidden border border-white/5 h-32 w-full hidden lg:block relative group bg-card/50">
+          <div className="lg:w-1/3 rounded-xl overflow-hidden border border-[#6B6B6B]/20 h-32 w-full hidden lg:block relative group bg-[#EFEAE3]">
             <img src={machineStock} alt="Industrial Facility" className="w-full h-full object-cover grayscale opacity-50 group-hover:opacity-100 transition-all duration-700" />
-            <div className="absolute inset-0 bg-linear-to-t from-background to-transparent" />
+            <div className="absolute inset-0 bg-linear-to-t from-[#F7F7F7] to-transparent" />
           </div>
         </div>
 
@@ -376,8 +376,8 @@ export default function ProcessFlow() {
                 <div className="relative z-10 flex flex-col items-center text-center">
                   {/* Step Card */}
                   <div className="relative w-32 h-32 mb-8">
-                    <div className="absolute inset-0 rounded-2xl bg-card border wf-border group-hover:border-accent/40 transition-all duration-500 shadow-lg group-hover:shadow-accent/5 overflow-hidden">
-                       <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-transparent via-secondary/20 to-transparent" />
+                    <div className="absolute inset-0 rounded-2xl bg-[#EFEAE3] border wf-border group-hover:border-[#2E6F57]/60 transition-all duration-500 shadow-lg overflow-hidden">
+                       <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-transparent via-[#2E6F57]/25 to-transparent" />
                     </div>
 
                     {/* Animation Core */}
@@ -389,17 +389,17 @@ export default function ProcessFlow() {
                     <IconBadge icon={step.icon} />
                     
                     {/* Step Number Badge */}
-                    <div className="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-background border wf-border flex items-center justify-center text-[10px] font-bold text-secondary z-20">
+                    <div className="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-[#F7F7F7] border wf-border flex items-center justify-center text-[10px] font-bold text-[#2E6F57] z-20">
                       {String(index + 1).padStart(2, '0')}
                     </div>
                   </div>
 
-                  <h3 className="text-base font-bold wf-title mb-1 uppercase tracking-wider group-hover:text-tertiary transition-colors">
+                  <h3 className="text-base font-bold wf-title mb-1 uppercase tracking-wider group-hover:text-[#2E6F57] transition-colors">
                     {step.title}
                   </h3>
 
                   {(step.subtitle || step.variantLabel) && (
-                    <span className="text-[10px] text-secondary/60 uppercase tracking-widest block mb-2 font-medium">
+                    <span className="text-[10px] text-[#6B6B6B] uppercase tracking-widest block mb-2 font-medium">
                       {step.subtitle ?? (step.variantLabel ? `— ${step.variantLabel}` : null)}
                     </span>
                   )}
@@ -417,15 +417,15 @@ export default function ProcessFlow() {
 
                   {/* Description: keep hover-reveal (as-is), but make it legible when shown */}
                   <div className="max-w-[180px] mt-2">
-                    <p className="text-[11px] text-muted-foreground/90 leading-relaxed opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                    <p className="text-[11px] text-[#6B6B6B] leading-relaxed opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
                       {step.desc}
                     </p>
                   </div>
 
                   {/* End-state labels (09–12) to visually “settle” the workflow */}
                   {step.state && (
-                    <div className="mt-3 inline-flex items-center gap-2 rounded-full border wf-border bg-white/[0.03] px-3 py-1">
-                      <span className="w-1.5 h-1.5 rounded-full bg-tertiary" />
+                    <div className="mt-3 inline-flex items-center gap-2 rounded-full border wf-border bg-white px-3 py-1">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#2E6F57]" />
                       <span className="text-[10px] uppercase tracking-widest wf-meta font-semibold">
                         {step.state}
                       </span>
@@ -442,8 +442,8 @@ export default function ProcessFlow() {
                     arrowType === 'down' && "top-32 left-1/2 -translate-x-1/2 w-1 h-32"
                   )}>
                     <div className={cn(
-                      /* Main flow lines: solid, brighter, slightly thicker */
-                      "relative bg-white/90",
+                      /* Main flow lines: solid, accent */
+                      "relative bg-[#2E6F57]/80",
                       (arrowType === 'right' || arrowType === 'left') ? "w-32 h-[2px]" : "w-[2px] h-32"
                     )}>
                       {/* Flow Pulse */}
@@ -458,14 +458,14 @@ export default function ProcessFlow() {
                         }}
                         transition={{ duration: 2.5, repeat: Infinity, ease: "linear" }}
                         className={cn(
-                          "absolute bg-accent/55 shadow-[0_0_15px_hsl(var(--color-accent))]",
+                          "absolute bg-[#2E6F57]/55 shadow-[0_0_15px_rgba(46,111,87,0.35)]",
                           (arrowType === 'right' || arrowType === 'left') ? "h-full w-16" : "w-full h-16"
                         )}
                       />
                       
                       {/* Arrow Head */}
                       <div className={cn(
-                        "absolute wf-icon",
+                        "absolute text-[#2E6F57]",
                         arrowType === 'right' && "right-0 top-1/2 -translate-y-1/2 translate-x-1/2",
                         arrowType === 'left' && "left-0 top-1/2 -translate-y-1/2 -translate-x-1/2",
                         arrowType === 'down' && "bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"
@@ -483,72 +483,72 @@ export default function ProcessFlow() {
         </div>
 
         {/* Supporting Explanatory Text */}
-        <div className="mt-20 max-w-4xl mx-auto border-t border-white/5 pt-12 space-y-12">
+        <div className="mt-20 max-w-4xl mx-auto border-t border-[#6B6B6B]/20 pt-12 space-y-12">
           <div className="space-y-6">
-            <h3 className="text-2xl font-heading font-bold text-white uppercase tracking-tight">Technical Architecture & Workflow</h3>
-            <p className="text-xl text-muted-foreground leading-relaxed">
+            <h3 className="text-2xl font-heading font-bold text-[#2E6F57] uppercase tracking-tight">Technical Architecture & Workflow</h3>
+            <p className="text-xl text-[#6B6B6B] leading-relaxed">
               The recycling process integrates crushing, screening, washing, and water recovery into a single closed-loop system. Granite waste, slurry, and rejected blocks are processed through multiple stages to produce construction-grade materials while ensuring zero liquid discharge and complete reuse of waste streams.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
-              <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
-                <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+            <div className="bg-[#EFEAE3] p-8 rounded-2xl border border-[#6B6B6B]/20 space-y-4">
+              <h4 className="text-[#6B6B6B] font-bold uppercase tracking-wider text-sm flex items-center gap-2">
+                <div className="w-1.5 h-1.5 rounded-full bg-[#2E6F57]" />
                 Phase I: Material Reduction
               </h4>
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-sm leading-relaxed text-[#6B6B6B]">
                 Initial processing begins with the intake of raw granite waste. Rejected blocks and debris are fed into a high-capacity jaw crusher. This stage is critical for achieving primary size reduction, breaking down massive waste into manageable fragments suitable for secondary processing. The system is calibrated to handle various hardness levels typical of premium granite.
               </p>
             </div>
-            <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-4">
-              <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
-                <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+            <div className="bg-[#EFEAE3] p-8 rounded-2xl border border-[#6B6B6B]/20 space-y-4">
+              <h4 className="text-[#6B6B6B] font-bold uppercase tracking-wider text-sm flex items-center gap-2">
+                <div className="w-1.5 h-1.5 rounded-full bg-[#2E6F57]" />
                 Phase II: Classification & Washing
               </h4>
-              <p className="text-sm leading-relaxed text-muted-foreground">
+              <p className="text-sm leading-relaxed text-[#6B6B6B]">
                 Secondary crushing and vibrating screens further refine the material. The sand washing unit uses hydraulic classification to remove ultra-fine impurities and organic matter. This ensures that the resulting Manufactured Sand (M-Sand) and Plastering Sand (P-Sand) possess the ideal grain shape and purity required for high-strength concrete applications.
               </p>
             </div>
           </div>
 
-          <div className="bg-white/[0.02] p-8 rounded-2xl border border-white/5 space-y-6">
-            <h4 className="text-white font-bold uppercase tracking-wider text-sm flex items-center gap-2">
-              <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+          <div className="bg-[#EFEAE3] p-8 rounded-2xl border border-[#6B6B6B]/20 space-y-6">
+            <h4 className="text-[#6B6B6B] font-bold uppercase tracking-wider text-sm flex items-center gap-2">
+              <div className="w-1.5 h-1.5 rounded-full bg-[#2E6F57]" />
               Closed-Loop Water Management
             </h4>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="space-y-2">
-                    <span className="text-tertiary font-bold text-lg">90%</span>
-                <p className="text-xs text-muted-foreground">Water recovery rate through automated filtration.</p>
+                    <span className="text-[#2E6F57] font-bold text-lg">90%</span>
+                <p className="text-xs text-[#6B6B6B]">Water recovery rate through automated filtration.</p>
               </div>
               <div className="space-y-2">
-                    <span className="text-tertiary font-bold text-lg">ZLD</span>
-                <p className="text-xs text-muted-foreground">Zero Liquid Discharge protocol for environmental safety.</p>
+                    <span className="text-[#2E6F57] font-bold text-lg">ZLD</span>
+                <p className="text-xs text-[#6B6B6B]">Zero Liquid Discharge protocol for environmental safety.</p>
               </div>
               <div className="space-y-2">
-                    <span className="text-tertiary font-bold text-lg">Continuous</span>
-                <p className="text-xs text-muted-foreground">Recirculation loop minimizing external intake.</p>
+                    <span className="text-[#2E6F57] font-bold text-lg">Continuous</span>
+                <p className="text-xs text-[#6B6B6B]">Recirculation loop minimizing external intake.</p>
               </div>
             </div>
-            <p className="text-sm leading-relaxed text-muted-foreground border-t border-white/5 pt-6">
+            <p className="text-sm leading-relaxed text-[#6B6B6B] border-t border-[#6B6B6B]/20 pt-6">
               By recirculating process water and recovering mineral fines, the system eliminates traditional industrial waste runoff. Every cubic meter of water is accounted for, significantly reducing the environmental footprint and operational costs of the facility. Advanced hydraulic classification separates particles with precision, ensuring the final product rivals virgin river sand.
             </p>
           </div>
 
-              <div className="flex items-center gap-4 text-sm text-tertiary font-mono bg-white/5 p-6 rounded-xl border border-tertiary/10">
-              <div className="p-2 bg-tertiary/20 rounded-lg">
-              <RefreshCw className="w-4 h-4 text-tertiary animate-spin-slow" />
+              <div className="flex items-center gap-4 text-sm text-[#2E6F57] font-mono bg-[#EFEAE3] p-6 rounded-xl border border-[#6B6B6B]/20">
+              <div className="p-2 bg-[#2E6F57]/15 rounded-lg">
+              <RefreshCw className="w-4 h-4 text-[#2E6F57] animate-spin-slow" />
             </div>
             <div>
               <span className="uppercase tracking-widest font-bold text-[10px] block mb-1">Critical Technical Note:</span>
-              <p className="text-xs opacity-80 leading-relaxed">Clarified water from the washing process is treated through high-pressure settling tanks and filter press systems, then pressurized for immediate reuse within the primary washing cycle.</p>
+              <p className="text-xs opacity-80 leading-relaxed text-[#6B6B6B]">Clarified water from the washing process is treated through high-pressure settling tanks and filter press systems, then pressurized for immediate reuse within the primary washing cycle.</p>
             </div>
           </div>
         </div>
 
         {/* Mobile View - Simplified Timeline */}
-        <div className="lg:hidden relative border-l border-white/10 ml-6 space-y-16 py-8">
+        <div className="lg:hidden relative border-l border-[#6B6B6B]/30 ml-6 space-y-16 py-8">
           {steps.map((step, index) => (
             <motion.div 
               key={step.id} 
@@ -557,18 +557,18 @@ export default function ProcessFlow() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <span className="absolute -left-[5px] top-4 w-2.5 h-2.5 rounded-full bg-card border border-white/20 group-hover:bg-accent transition-colors" />
+              <span className="absolute -left-[5px] top-4 w-2.5 h-2.5 rounded-full bg-[#F7F7F7] border border-[#6B6B6B]/40 group-hover:bg-[#2E6F57] transition-colors" />
               <div className="flex flex-col gap-4">
                 <div className="flex items-center gap-4">
-                  <div className="w-16 h-16 rounded-xl bg-card border border-white/5 flex items-center justify-center">
+                  <div className="w-16 h-16 rounded-xl bg-[#EFEAE3] border border-[#6B6B6B]/20 flex items-center justify-center">
                     <MachineAnimation type={step.animation || ''} />
                   </div>
                   <div>
-                    <span className="text-[10px] font-bold text-tertiary mb-1 block">STEP {index + 1}</span>
-                    <h3 className="text-lg font-bold text-white leading-tight">{step.title}</h3>
+                    <span className="text-[10px] font-bold text-[#2E6F57] mb-1 block">STEP {index + 1}</span>
+                    <h3 className="text-lg font-bold text-[#2E6F57] leading-tight">{step.title}</h3>
                   </div>
                 </div>
-                <p className="text-sm text-muted-foreground leading-relaxed">{step.desc}</p>
+                <p className="text-sm text-[#6B6B6B] leading-relaxed">{step.desc}</p>
               </div>
             </motion.div>
           ))}
